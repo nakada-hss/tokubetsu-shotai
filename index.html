@@ -81,6 +81,14 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
 .meta { display: grid; grid-template-columns: max-content 1fr; gap: 5px 10px; margin: 10px 0 0; font-size: 14px; align-items: start; }
 .meta dt { line-height: 1.5; padding-top: 1px; } .meta dd { margin: 0; }
 .fee { font-weight: 700; color: var(--red); }
+/* 申し込みボタン（講座ごと。リンク先があればそこへ。無ければダミー：押すと「準備中」と出るだけ） */
+.act { margin-top: 12px; }
+.abtn { display: inline-block; background: #c62828; color: #fff; font-size: 15px; font-weight: 700; letter-spacing: .06em; text-decoration: none;
+  border-radius: 4px; padding: 10px 28px; box-shadow: 0 1px 0 rgba(0,0,0,.12); }
+.abtn::after { content: "›"; margin-left: 10px; font-weight: 400; }
+.abtn:hover { background: #a82020; }
+.abtn:focus-visible { outline: 3px solid #f4b4b4; outline-offset: 2px; }
+.anote { display: block; font-size: 13px; color: var(--gray); margin-top: 6px; }
 .more { margin-top: 10px; border-top: 1px dashed var(--line2); padding-top: 6px; }
 .more summary { cursor: pointer; font-size: 14px; color: var(--blue); font-weight: 500; list-style: none; display: inline-flex; align-items: center; gap: 4px; }
 .more summary::-webkit-details-marker { display: none; }
@@ -144,6 +152,7 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
   .meta dt.fee-l { display: none; } .meta dd.fee { grid-column: 1 / -1; }
   .lc img { width: 72px; }
   .gaiyo { grid-template-columns: 6.5em minmax(0, 1fr); }
+  .abtn { display: block; text-align: center; padding: 12px 16px; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 </style>
@@ -176,6 +185,7 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
     <div class="ttl kp"><span class="tlink nolink">申告書の<wbr>自動記帳チェックと<wbr>監査は<wbr>AIに<wbr>任せる</span></div>
     <div class="lect"><img class="lim" src="img/kou_0370.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">杉山 勇樹</span><span class="kata">杉山税理士事務所 <wbr>代表／<wbr>税理士・<wbr>AI活用コンサルタント</span></div></div><div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -215,6 +225,7 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
     <div class="ttl kp"><span class="tlink nolink">不動産権利の<wbr>調整や<wbr>買取交渉の<wbr>障害と<wbr>解決への<wbr>アイデア</span></div>
     <div class="lect"><img class="lim" src="img/kou_0565.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">三土 未知生</span><span class="kata">弁護士法人樋口国際法律事務所 <wbr>弁護士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -258,6 +269,7 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
     <div class="ttl kp"><span class="tlink nolink">年末調整・<wbr>確定申告を、<wbr>AIで<wbr>自動化します。<wbr>会計ソフト・<wbr>申告書ソフトまで<wbr>「完全自動化」する<wbr>方法</span></div>
     <div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -299,6 +311,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
     <div class="ttl kp"><span class="tlink nolink">AIで<wbr>変える<wbr>会計事務所の<wbr>業務と<wbr>顧問先サービス</span></div>
     <div class="lect"><img class="lim" src="img/kou_0669.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">松本 毅</span><span class="kata">税理士法人古田土会計 <wbr>執行役員／<wbr>人財開発本部・<wbr>事業推進本部 <wbr>本部長</span></div></div><div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -345,6 +358,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
     <div class="ttl kp"><span class="tlink nolink">税理士が<wbr>知っておきたい<wbr>損害賠償責任の<wbr>実務</span></div>
     <div class="lect"><img class="lim" src="img/kou_0659.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">河村 尚</span><span class="kata">和田倉門法律事務所 <wbr>弁護士（東京弁護士会）⁠／<wbr>シニアアソシエイト</span></div></div><div class="lect"><img class="lim" src="img/kou_0660.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">内田 久美子</span><span class="kata">和田倉門法律事務所 <wbr>弁護士（第二東京弁護士会）⁠／<wbr>パートナー</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -382,6 +396,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
     <div class="ttl kp"><span class="tlink nolink">最新の<wbr>税制改正に<wbr>対応！！<wbr>個人の<wbr>『金融商品』に<wbr>係る<wbr>税務</span></div>
     <div class="lect"><img class="lim" src="img/kou_0668.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">阿部 行輝</span><span class="kata">阿部行輝税理士事務所 <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -449,6 +464,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
     <div class="ttl kp"><span class="tlink nolink">暗号資産（仮想通貨）に<wbr>代表される<wbr>デジタル資産の<wbr>税務</span></div>
     <div class="lect"><img class="lim" src="img/kou_0469.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">沼澤 健人</span><span class="kata">株式会社Aerial <wbr>Partners <wbr>取締役 <wbr>Head <wbr>of <wbr>Aerial <wbr>Partners</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -485,6 +501,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
     <div class="ttl kp"><span class="tlink nolink">令和9年度税制改正の<wbr>解説</span></div>
     <div class="lect"><img class="lim" src="img/kou_0220.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">太田 達也</span><span class="kata">公認会計士・<wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -528,6 +545,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
     <div class="ttl kp"><span class="tlink nolink">コンピューターユース丸わかり<wbr>セミナー【確定申告編】</span></div>
     <div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -573,6 +591,7 @@ AIがパソコンの画面を見ながら、マウスやキーボードを操作
     <div class="ttl kp"><span class="tlink nolink">事業承継信託の<wbr>契約・<wbr>重説実務</span></div>
     <div class="lect"><img class="lim" src="img/kou_0337.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">斎藤 竜</span><span class="kata">司法書士事務所リーガルエステート <wbr>代表司法書士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -619,5 +638,15 @@ AIがパソコンの画面を見ながら、マウスやキーボードを操作
   </div>
   <div class="gut sf-copy">Copyright © Zenkoku KEIYUKAI Cooperative 全国中小企業経友会事業協同組合 All Rights Reserved.</div>
 </footer>
+<script>
+// ダミーの申し込みボタン：どこへも飛ばず、ボタンの下に「準備中」と出すだけ
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('a.abtn.dummy');
+  if (!b) return;
+  e.preventDefault();
+  var n = b.parentNode.querySelector('.anote');
+  if (n) n.hidden = false;
+});
+</script>
 </body>
 </html>
