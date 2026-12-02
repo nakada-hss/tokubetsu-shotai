@@ -73,7 +73,11 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
 .ttl a.tlink:hover { text-decoration: underline; text-underline-offset: 3px; }
 .lect { font-size: 15.5px; font-weight: 700; margin-top: 5px; }
 .lect + .lect { margin-top: 0; }
-.lect .kata { font-size: 13px; font-weight: 400; color: var(--gray); }
+.lect .kata { font-size: 13px; font-weight: 400; color: var(--gray); margin-left: .9em; }
+.lim { display: none; }
+/* 言葉のまとまりでだけ改行する（<wbr> の所と空白で折る。収まらないときだけ途中で折る） */
+.kp, .lect, .hero, .kari, .sf, .apply { word-break: keep-all; overflow-wrap: anywhere; }
+.nw { white-space: nowrap; }
 .meta { display: grid; grid-template-columns: max-content 1fr; gap: 5px 10px; margin: 10px 0 0; font-size: 14px; align-items: start; }
 .meta dt { line-height: 1.5; padding-top: 1px; } .meta dd { margin: 0; }
 .fee { font-weight: 700; color: var(--red); }
@@ -120,12 +124,23 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .facts dd { font-size: 14.5px; }
   .wrap { padding-block: 14px 40px; }
-  .card { display: grid; grid-template-columns: 73px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 14px; row-gap: 0; padding: 14px 12px 14px 10px; }
-  .rail.rl2 { grid-column: 1; grid-row: 1; width: auto; border-right: 0; padding-right: 0; }
-  .rl2 .rdl span { font-size: 15px; }
-  .face { grid-column: 1; grid-row: 2; width: 56px; justify-self: center; margin-top: 10px; }
-  .body { grid-column: 2; grid-row: 1 / 3; border-left: 1px solid var(--line); padding-left: 12px; }
-  .ttl { font-size: 17px; } .lect { font-size: 14.5px; }
+  /* スマホ：講座の枠は1列。日付・時間を上の1行に、講師は1人ずつ小さい写真＋名前・肩書 */
+  .card { display: block; padding: 12px 14px 14px 13px; }
+  .rail.rl2 { width: auto; display: flex; align-items: baseline; gap: 12px; border-right: 0; padding: 0 0 8px; margin-bottom: 10px; border-bottom: 1px solid var(--line); }
+  .rl2 .rdl span { font-size: 17px; }
+  .rl2 .rtm { margin-top: 0; font-size: 14px; }
+  .face { display: none; }
+  .ttl { font-size: 17.5px; }
+  .lect { display: flex; align-items: center; gap: 10px; font-size: 15px; margin-top: 10px; }
+  .lect + .lect { margin-top: 8px; }
+  .lim { display: block; width: 44px; height: auto; flex: none; border-radius: 2px; }
+  .lt { min-width: 0; }
+  .lect .kata { display: block; margin-left: 0; font-size: 12.5px; line-height: 1.5; }
+  /* 開いた説明（講演内容・講師紹介）は枠の横幅いっぱいに。講師の写真は左に置いて、文は写真の下まで回り込む */
+  .lc { display: block; }
+  .lc::after { content: ""; display: block; clear: both; }
+  .lc img { float: left; width: 72px; margin: 4px 12px 6px 0; }
+  .lc-b { min-width: 0; }
   .meta dt.fee-l { display: none; } .meta dd.fee { grid-column: 1 / -1; }
   .lc img { width: 72px; }
   .gaiyo { grid-template-columns: 6.5em minmax(0, 1fr); }
@@ -134,15 +149,15 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
 </style>
 </head>
 <body>
-<div class="kari"><b>仮サイト</b>社内確認用・お正月限定のご案内（申込方法・公開の形は準備中）</div>
+<div class="kari"><b>仮サイト</b>社内確認用・<wbr>お正月限定の<wbr>ご案内（申込方法・<wbr>公開の<wbr>形は<wbr>準備中）</div>
 <div class="banner"><img src="img/banner01.jpg" alt="謹賀新年　夜明けの富士山と梅" width="1538" height="513"></div>
 <main class="wrap">
   <div class="hero">
     <span class="kbd">会計セミナー</span>
     <div class="catch">お正月限定のご案内</div>
-    <h1>会計事務所のための特別ご招待</h1>
+    <h1>会計事務所のための<wbr>特別ご招待</h1>
     <div class="orn">◇<b>◆</b>◇</div>
-    <p class="lead">旧年中は格別のご愛顧を賜り、厚く御礼申し上げます。<br>日頃の感謝を込めて、2027年1月から開催する<br class="pcbr">会計事務所向けセミナーに、特別にご招待いたします。</p>
+    <p class="lead">旧年中は<wbr>格別の<wbr>ご愛顧を<wbr>賜り、<wbr>厚く<wbr>御礼申し上げます。<br>日頃の<wbr>感謝を<wbr>込めて、<wbr>2027年1月から<wbr>開催する<br class="pcbr">会計事務所向け<wbr>セミナーに、<wbr>特別に<wbr>ご招待いたします。</p>
     <dl class="facts">
       <div><dt>開催</dt><dd>2027年1月〜2月<small>10講座</small></dd></div>
       <div><dt>会場</dt><dd>東宝日比谷ビル17F<small>東京（有楽町／日比谷）</small></dd></div>
@@ -157,9 +172,9 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
   <div class="face"><img src="img/kou_0370.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
-    <div class="catch">会計事務所の「確かめる仕事」を、AIに下見させる</div>
-    <div class="ttl"><span class="tlink nolink">申告書の自動記帳チェックと監査はAIに任せる</span></div>
-    <div class="lect">杉山 勇樹<span class="kata">　杉山税理士事務所 代表／税理士・AI活用コンサルタント</span></div><div class="lect">荒井 悠輔<span class="kata">　税理士法人ベリーベスト 税理士</span></div>
+    <div class="catch kp">会計事務所の<wbr>「確かめる仕事」を、<wbr>AIに<wbr>下見させる</div>
+    <div class="ttl kp"><span class="tlink nolink">申告書の<wbr>自動記帳チェックと<wbr>監査は<wbr>AIに<wbr>任せる</span></div>
+    <div class="lect"><img class="lim" src="img/kou_0370.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">杉山 勇樹</span><span class="kata">杉山税理士事務所 <wbr>代表／<wbr>税理士・<wbr>AI活用コンサルタント</span></div></div><div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
@@ -177,7 +192,7 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
 <li><strong>事務所でAIを安全に使うためのセキュリティ対策</strong>：お客様の情報をAIに渡すときの決まり、職員への使わせ方、パソコンやソフトの更新の確かめ方まで、事務所ですぐに始められる守り方をお伝えする</li>
 <li><strong>申告書への転記をAIに任せる</strong>：AIが人の代わりにパソコンの画面を操作し、数字を申告書へ書き写す。人は最後に確かめるだけで済む</li></ul></div>
         <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0370.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">杉山 勇樹<small>（すぎやま ゆうき）</small></div><div class="lc-k">杉山税理士事務所 代表／税理士・AI活用コンサルタント</div><div class="lc-p"><p>愛知県の税理士法人で、法人・個人の税務に携わってきた税理士です。大学院を修了後、現場でまず直面したのは終わりの見えない残業でした。多くの先生が通ってこられた道だと思います。なんとか業務を効率化できないかと考え、専門知識のないところからAIを独学で取り入れた結果、繁忙期の残業を50％以上削減しました。この働き方を広くお伝えしたいと考え、2026年7月に税理士法人を退職し、独立して「杉山税理士事務所」を開設。先生方の判断力やご経験は、AIに置き換わるものではありません。雑務はAIに任せ、人は判断に専念する。同じ現場を知る税理士だからこそ、地に足のついたAI活用をお手伝いできると考えております。</p></div></div></div><div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k">税理士法人ベリーベスト 税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
+        <div class="lc"><img src="img/kou_0370.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">杉山 勇樹<small>（すぎやま ゆうき）</small></div><div class="lc-k kp">杉山税理士事務所 <wbr>代表／<wbr>税理士・<wbr>AI活用コンサルタント</div><div class="lc-p"><p>愛知県の税理士法人で、法人・個人の税務に携わってきた税理士です。大学院を修了後、現場でまず直面したのは終わりの見えない残業でした。多くの先生が通ってこられた道だと思います。なんとか業務を効率化できないかと考え、専門知識のないところからAIを独学で取り入れた結果、繁忙期の残業を50％以上削減しました。この働き方を広くお伝えしたいと考え、2026年7月に税理士法人を退職し、独立して「杉山税理士事務所」を開設。先生方の判断力やご経験は、AIに置き換わるものではありません。雑務はAIに任せ、人は判断に専念する。同じ現場を知る税理士だからこそ、地に足のついたAI活用をお手伝いできると考えております。</p></div></div></div><div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k kp">税理士法人ベリーベスト <wbr>税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
         <h2>開催概要</h2>
         <dl class="gaiyo">
           <dt>日時</dt><dd>2027年1月13日（水）13:00〜14:30<span class="gnote">受付 12:30〜</span></dd>
@@ -196,9 +211,9 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
   <div class="face"><img src="img/kou_0565.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
-    <div class="catch">止まった交渉を再起動させるアイデアと実務知識</div>
-    <div class="ttl"><span class="tlink nolink">不動産権利の調整や買取交渉の障害と解決へのアイデア</span></div>
-    <div class="lect">三土 未知生<span class="kata">　弁護士法人樋口国際法律事務所 弁護士</span></div>
+    <div class="catch kp">止まった<wbr>交渉を<wbr>再起動させる<wbr>アイデアと<wbr>実務知識</div>
+    <div class="ttl kp"><span class="tlink nolink">不動産権利の<wbr>調整や<wbr>買取交渉の<wbr>障害と<wbr>解決への<wbr>アイデア</span></div>
+    <div class="lect"><img class="lim" src="img/kou_0565.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">三土 未知生</span><span class="kata">弁護士法人樋口国際法律事務所 <wbr>弁護士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
@@ -213,7 +228,7 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
 【１】交渉の着眼点<br>
 【２】取引障害への対応事例と基礎知識</strong><br><ol><li>接道用敷地の共有者が認知症である事例</li><li>接道用敷地が訴訟に至った事例</li><li>売主の遺産分割が難航する事例</li><li>売主の国際相続が絡む事例</li><li>通行権についての係争が絡む事例</li></ol><strong>【３】取引材料の発掘</strong><hr>※本セミナーは全国経友会と株式会社東京アプレイザルとの共同開催となります。</div>
         <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0565.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">三土 未知生<small>（みつち みちお）</small></div><div class="lc-k">弁護士法人樋口国際法律事務所 弁護士</div><div class="lc-p"><p>2006年 早稲田大学法学部卒業<br>
+        <div class="lc"><img src="img/kou_0565.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">三土 未知生<small>（みつち みちお）</small></div><div class="lc-k kp">弁護士法人樋口国際法律事務所 <wbr>弁護士</div><div class="lc-p"><p>2006年 早稲田大学法学部卒業<br>
 2006年 株式会社日本航空インターナショナル<br>
 2012年 上智大学法科大学院修了<br>
 2014年 吉澤総合法律事務所<br>
@@ -239,9 +254,9 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
   <div class="face"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
-    <div class="catch">AIがパソコンを勝手に操作！</div>
-    <div class="ttl"><span class="tlink nolink">年末調整・確定申告を、AIで自動化します。会計ソフト・申告書ソフトまで「完全自動化」する方法</span></div>
-    <div class="lect">荒井 悠輔<span class="kata">　税理士法人ベリーベスト 税理士</span></div>
+    <div class="catch kp">AIが<wbr>パソコンを<wbr>勝手に<wbr>操作！</div>
+    <div class="ttl kp"><span class="tlink nolink">年末調整・<wbr>確定申告を、<wbr>AIで<wbr>自動化します。<wbr>会計ソフト・<wbr>申告書ソフトまで<wbr>「完全自動化」する<wbr>方法</span></div>
+    <div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
@@ -261,7 +276,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
 <li>所長が決めておくこと：任せる作業と、人が確認する作業の分け方</li>
 </ol></div>
         <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k">税理士法人ベリーベスト 税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
+        <div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k kp">税理士法人ベリーベスト <wbr>税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
         <h2>開催概要</h2>
         <dl class="gaiyo">
           <dt>日時</dt><dd>2027年1月15日（金）16:00〜17:30<span class="gnote">受付 15:30〜</span></dd>
@@ -280,9 +295,9 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
   <div class="face"><img src="img/kou_0669.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
-    <div class="catch">古田土会計松本毅氏 × 荒井悠輔氏 コラボセミナー特別回 350名規模の会計事務所の取組事例</div>
-    <div class="ttl"><span class="tlink nolink">AIで変える会計事務所の業務と顧問先サービス</span></div>
-    <div class="lect">松本 毅<span class="kata">　税理士法人古田土会計 執行役員／人財開発本部・事業推進本部 本部長</span></div><div class="lect">荒井 悠輔<span class="kata">　税理士法人ベリーベスト 税理士</span></div>
+    <div class="catch kp">古田土会計松本毅氏 <wbr>× <wbr>荒井悠輔氏 <wbr>コラボセミナー特別回 <wbr>350名規模の<wbr>会計事務所の<wbr>取組事例</div>
+    <div class="ttl kp"><span class="tlink nolink">AIで<wbr>変える<wbr>会計事務所の<wbr>業務と<wbr>顧問先サービス</span></div>
+    <div class="lect"><img class="lim" src="img/kou_0669.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">松本 毅</span><span class="kata">税理士法人古田土会計 <wbr>執行役員／<wbr>人財開発本部・<wbr>事業推進本部 <wbr>本部長</span></div></div><div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
@@ -307,7 +322,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
 <ul>
 <li>顧問先サービスに関する具体的な方針と、提供するサービスのこれまでとこれから</li></ul></div>
         <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0669.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">松本 毅<small>（まつもと つよし）</small></div><div class="lc-k">税理士法人古田土会計 執行役員／人財開発本部・事業推進本部 本部長</div><div class="lc-p"><p>政府系金融機関を経て、2006年に古田土会計グループに入社。業務の標準化・製販分離・DX化などの「仕組み創り」を推進し、現在は採用・教育・評価などの「人創り」に携わる。培ったノウハウを、会計事務所向けに「生産性向上」「社員教育」のコンテンツとして提供している。「freee Advisor Day 2026」で、AI活用をテーマにしたセッションに登壇。</p></div></div></div><div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k">税理士法人ベリーベスト 税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
+        <div class="lc"><img src="img/kou_0669.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">松本 毅<small>（まつもと つよし）</small></div><div class="lc-k kp">税理士法人古田土会計 <wbr>執行役員／<wbr>人財開発本部・<wbr>事業推進本部 <wbr>本部長</div><div class="lc-p"><p>政府系金融機関を経て、2006年に古田土会計グループに入社。業務の標準化・製販分離・DX化などの「仕組み創り」を推進し、現在は採用・教育・評価などの「人創り」に携わる。培ったノウハウを、会計事務所向けに「生産性向上」「社員教育」のコンテンツとして提供している。「freee Advisor Day 2026」で、AI活用をテーマにしたセッションに登壇。</p></div></div></div><div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k kp">税理士法人ベリーベスト <wbr>税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
         <h2>開催概要</h2>
         <dl class="gaiyo">
           <dt>日時</dt><dd>2027年1月20日（水）13:00〜14:30<span class="gnote">受付 12:30〜</span></dd>
@@ -326,9 +341,9 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
   <div class="face"><img src="img/kou_0659.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
-    <div class="catch">裁判例から学ぶトラブル防止のポイント</div>
-    <div class="ttl"><span class="tlink nolink">税理士が知っておきたい損害賠償責任の実務</span></div>
-    <div class="lect">河村 尚<span class="kata">　和田倉門法律事務所 弁護士（東京弁護士会）／シニアアソシエイト</span></div><div class="lect">内田 久美子<span class="kata">　和田倉門法律事務所 弁護士（第二東京弁護士会）／パートナー</span></div>
+    <div class="catch kp">裁判例から<wbr>学ぶ<wbr>トラブル防止の<wbr>ポイント</div>
+    <div class="ttl kp"><span class="tlink nolink">税理士が<wbr>知っておきたい<wbr>損害賠償責任の<wbr>実務</span></div>
+    <div class="lect"><img class="lim" src="img/kou_0659.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">河村 尚</span><span class="kata">和田倉門法律事務所 <wbr>弁護士（東京弁護士会）⁠／<wbr>シニアアソシエイト</span></div></div><div class="lect"><img class="lim" src="img/kou_0660.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">内田 久美子</span><span class="kata">和田倉門法律事務所 <wbr>弁護士（第二東京弁護士会）⁠／<wbr>パートナー</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
@@ -344,7 +359,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
 【６】損害賠償トラブルを防ぐための実務上のポイント</h3>
 ※本セミナーは全国中小企業経友会事業協同組合と株式会社東京アプレイザルとの共同開催となります。</div>
         <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0659.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">河村 尚<small>（かわむら なお）</small></div><div class="lc-k">和田倉門法律事務所 弁護士（東京弁護士会）／シニアアソシエイト</div><div class="lc-p"><p>2010年大阪市立大学法学部卒業、2013年大阪大学大学院高等司法研究科修了。2015年弁護士登録。あたご法律事務所を経て、2019年和田倉門法律事務所入所。税務争訟、企業法務、民事訴訟等を幅広く取り扱う。2023年よりイー・ガーディアン株式会社社外取締役（監査等委員）。</p></div></div></div><div class="lc"><img src="img/kou_0660.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">内田 久美子<small>（うちだ くみこ）</small></div><div class="lc-k">和田倉門法律事務所 弁護士（第二東京弁護士会）／パートナー</div><div class="lc-p"><p>慶應義塾大学文学部卒業。2000年弁護士登録、鳥飼総合法律事務所入所。2008年より同所パートナー。2016年和田倉門法律事務所設立。税務調査、税務争訟、税理士損害賠償責任、事業承継等の税務・法務を多数取り扱う。税理士損害賠償責任に関する執筆・講演実績も多数。</p></div></div></div>
+        <div class="lc"><img src="img/kou_0659.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">河村 尚<small>（かわむら なお）</small></div><div class="lc-k kp">和田倉門法律事務所 <wbr>弁護士（東京弁護士会）⁠／<wbr>シニアアソシエイト</div><div class="lc-p"><p>2010年大阪市立大学法学部卒業、2013年大阪大学大学院高等司法研究科修了。2015年弁護士登録。あたご法律事務所を経て、2019年和田倉門法律事務所入所。税務争訟、企業法務、民事訴訟等を幅広く取り扱う。2023年よりイー・ガーディアン株式会社社外取締役（監査等委員）。</p></div></div></div><div class="lc"><img src="img/kou_0660.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">内田 久美子<small>（うちだ くみこ）</small></div><div class="lc-k kp">和田倉門法律事務所 <wbr>弁護士（第二東京弁護士会）⁠／<wbr>パートナー</div><div class="lc-p"><p>慶應義塾大学文学部卒業。2000年弁護士登録、鳥飼総合法律事務所入所。2008年より同所パートナー。2016年和田倉門法律事務所設立。税務調査、税務争訟、税理士損害賠償責任、事業承継等の税務・法務を多数取り扱う。税理士損害賠償責任に関する執筆・講演実績も多数。</p></div></div></div>
         <h2>開催概要</h2>
         <dl class="gaiyo">
           <dt>日時</dt><dd>2027年1月22日（金）14:00〜16:10<span class="gnote">受付 13:30〜</span></dd>
@@ -363,9 +378,9 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
   <div class="face"><img src="img/kou_0668.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
-    <div class="catch">海外の金融商品の課税関係についても対応</div>
-    <div class="ttl"><span class="tlink nolink">最新の税制改正に対応！！個人の『金融商品』に係る税務</span></div>
-    <div class="lect">阿部 行輝<span class="kata">　阿部行輝税理士事務所 税理士</span></div>
+    <div class="catch kp">海外の<wbr>金融商品の<wbr>課税関係についても<wbr>対応</div>
+    <div class="ttl kp"><span class="tlink nolink">最新の<wbr>税制改正に<wbr>対応！！<wbr>個人の<wbr>『金融商品』に<wbr>係る<wbr>税務</span></div>
+    <div class="lect"><img class="lim" src="img/kou_0668.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">阿部 行輝</span><span class="kata">阿部行輝税理士事務所 <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
@@ -393,7 +408,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
 邦貨換算レート、為替差損益等
 <hr>※本セミナーは全国経友会と株式会社東京アプレイザルとの共同開催となります。</div>
         <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0668.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">阿部 行輝<small>（あべ ゆきてる）</small></div><div class="lc-k">阿部行輝税理士事務所 税理士</div><div class="lc-p"><p>1977年 慶應義塾大学法学部法律学科卒業<br>
+        <div class="lc"><img src="img/kou_0668.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">阿部 行輝<small>（あべ ゆきてる）</small></div><div class="lc-k kp">阿部行輝税理士事務所 <wbr>税理士</div><div class="lc-p"><p>1977年 慶應義塾大学法学部法律学科卒業<br>
 同年   東京国税局採用<br>
 1987年 東京国税局査察部<br>
 1991年 国税庁広報課<br>
@@ -430,9 +445,9 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
   <div class="face"><img src="img/kou_0469.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
-    <div class="catch">デジタル資産市場の拡大によりニーズが急増！</div>
-    <div class="ttl"><span class="tlink nolink">暗号資産（仮想通貨）に代表されるデジタル資産の税務</span></div>
-    <div class="lect">沼澤 健人<span class="kata">　株式会社Aerial Partners 取締役 Head of Aerial Partners</span></div>
+    <div class="catch kp">デジタル資産市場の<wbr>拡大により<wbr>ニーズが<wbr>急増！</div>
+    <div class="ttl kp"><span class="tlink nolink">暗号資産（仮想通貨）に<wbr>代表される<wbr>デジタル資産の<wbr>税務</span></div>
+    <div class="lect"><img class="lim" src="img/kou_0469.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">沼澤 健人</span><span class="kata">株式会社Aerial <wbr>Partners <wbr>取締役 <wbr>Head <wbr>of <wbr>Aerial <wbr>Partners</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
@@ -447,7 +462,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
 【５】確定申告実務上の対応方法</strong>
 <hr>※本セミナーは全国経友会と株式会社東京アプレイザルとの共同開催となります。</div>
         <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0469.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">沼澤 健人<small>（ぬまさわ  けんと）</small></div><div class="lc-k">株式会社Aerial Partners 取締役 Head of Aerial Partners</div><div class="lc-p"><p>KPMG 有限責任あずさ監査法人退職後、マンガ事業を手掛けるtaskey株式会社を創業し、2021年にTencentグループ入りを果たす（監査役現任）。株式会社Atlas Accounting代表を務め、複数のブロックチェーン企業や暗号資産交換業者、インキュベーターのアドバイザーを歴任。2017年にAerial Partnersを創業し、デジタル資産の確定申告サービスや、金融機関向けのデータ管理ソリューションを提供。2024年に米国最大手のデジタル資産データ管理企業であるLukka,Inc.のグループ入りを果たす。一般社団法人日本仮想通貨ビジネス協会(JCBA) 税制検討部会長も歴任。</p></div></div></div>
+        <div class="lc"><img src="img/kou_0469.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">沼澤 健人<small>（ぬまさわ  けんと）</small></div><div class="lc-k kp">株式会社Aerial <wbr>Partners <wbr>取締役 <wbr>Head <wbr>of <wbr>Aerial <wbr>Partners</div><div class="lc-p"><p>KPMG 有限責任あずさ監査法人退職後、マンガ事業を手掛けるtaskey株式会社を創業し、2021年にTencentグループ入りを果たす（監査役現任）。株式会社Atlas Accounting代表を務め、複数のブロックチェーン企業や暗号資産交換業者、インキュベーターのアドバイザーを歴任。2017年にAerial Partnersを創業し、デジタル資産の確定申告サービスや、金融機関向けのデータ管理ソリューションを提供。2024年に米国最大手のデジタル資産データ管理企業であるLukka,Inc.のグループ入りを果たす。一般社団法人日本仮想通貨ビジネス協会(JCBA) 税制検討部会長も歴任。</p></div></div></div>
         <h2>開催概要</h2>
         <dl class="gaiyo">
           <dt>日時</dt><dd>2027年2月1日（月）14:00〜16:10<span class="gnote">受付 13:30〜</span></dd>
@@ -466,9 +481,9 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
   <div class="face"><img src="img/kou_0220.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
-    <div class="catch">消費税・事業承継・租税特別措置。大きく動く改正を、実務の視点で</div>
-    <div class="ttl"><span class="tlink nolink">令和9年度税制改正の解説</span></div>
-    <div class="lect">太田 達也<span class="kata">　公認会計士・税理士</span></div>
+    <div class="catch kp">消費税・<wbr>事業承継・<wbr>租税特別措置。<wbr>大きく<wbr>動く<wbr>改正を、<wbr>実務の<wbr>視点で</div>
+    <div class="ttl kp"><span class="tlink nolink">令和9年度税制改正の<wbr>解説</span></div>
+    <div class="lect"><img class="lim" src="img/kou_0220.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">太田 達也</span><span class="kata">公認会計士・<wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
@@ -489,7 +504,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
 <hr>※講義内容は、令和9年度税制改正大綱の内容により変更となる場合があります。<br>
 ※こちらのセミナーは会場開催のみとなります。</div>
         <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0220.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">太田 達也<small>（おおた たつや）</small></div><div class="lc-k">公認会計士・税理士</div><div class="lc-p"><p>昭和56年慶應義塾大学経済学部卒業。第一勧業銀行（現 みずほ銀行）を経て、昭和63年公認会計士第2次試験合格後、太田昭和監査法人（現 EY新日本有限責任監査法人）入所。平成4年公認会計士登録。上場企業の監査業務を経て、同法人ナレッジ本部のフェローとして会計・税務・法律など幅広い分野の助言・指導に携わる。<br>
+        <div class="lc"><img src="img/kou_0220.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">太田 達也<small>（おおた たつや）</small></div><div class="lc-k kp">公認会計士・<wbr>税理士</div><div class="lc-p"><p>昭和56年慶應義塾大学経済学部卒業。第一勧業銀行（現 みずほ銀行）を経て、昭和63年公認会計士第2次試験合格後、太田昭和監査法人（現 EY新日本有限責任監査法人）入所。平成4年公認会計士登録。上場企業の監査業務を経て、同法人ナレッジ本部のフェローとして会計・税務・法律など幅広い分野の助言・指導に携わる。<br>
 豊富な実務経験・知識・情報力を活かし、各種実務セミナーの講師として活躍中。実務に必須の事項を網羅した実践的な講義には定評がある。</p></div></div></div>
         <h2>開催概要</h2>
         <dl class="gaiyo">
@@ -509,9 +524,9 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
   <div class="face"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
-    <div class="catch">確定申告、今年はAIに入力させる</div>
-    <div class="ttl"><span class="tlink nolink">コンピューターユース丸わかりセミナー【確定申告編】</span></div>
-    <div class="lect">荒井 悠輔<span class="kata">　税理士法人ベリーベスト 税理士</span></div>
+    <div class="catch kp">確定申告、<wbr>今年は<wbr>AIに<wbr>入力させる</div>
+    <div class="ttl kp"><span class="tlink nolink">コンピューターユース丸わかり<wbr>セミナー【確定申告編】</span></div>
+    <div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
@@ -535,7 +550,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
 <p><strong>用語の解説：コンピューターユースとは</strong><br>
 AIがパソコンの画面を見ながら、マウスやキーボードを操作して作業を進める機能。APIのないソフトでも、人と同じように画面から入力できます。</p></div>
         <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k">税理士法人ベリーベスト 税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
+        <div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k kp">税理士法人ベリーベスト <wbr>税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
         <h2>開催概要</h2>
         <dl class="gaiyo">
           <dt>日時</dt><dd>2027年2月5日（金）14:00〜15:30<span class="gnote">受付 13:30〜</span></dd>
@@ -554,9 +569,9 @@ AIがパソコンの画面を見ながら、マウスやキーボードを操作
   <div class="face"><img src="img/kou_0337.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
-    <div class="catch">経営権凍結を防ぎ、法的留意点・不利益に対応する</div>
-    <div class="ttl"><span class="tlink nolink">事業承継信託の契約・重説実務</span></div>
-    <div class="lect">斎藤 竜<span class="kata">　司法書士事務所リーガルエステート 代表司法書士</span></div>
+    <div class="catch kp">経営権凍結を<wbr>防ぎ、<wbr>法的留意点・<wbr>不利益に<wbr>対応する</div>
+    <div class="ttl kp"><span class="tlink nolink">事業承継信託の<wbr>契約・<wbr>重説実務</span></div>
+    <div class="lect"><img class="lim" src="img/kou_0337.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">斎藤 竜</span><span class="kata">司法書士事務所リーガルエステート <wbr>代表司法書士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
@@ -578,7 +593,7 @@ AIがパソコンの画面を見ながら、マウスやキーボードを操作
 <ul><li>経営権凍結を回避するための指図権と、判断能力低下後の受託者単独行使への移行を契約書に段階的に定める方法</li><li>事業承継税制が適用できないことの重大な不利益を、遺留分リスクとセットで重説の「その他留意点」に明記する実務</li><li>経営権と配当金（経済的利益）を分離することで、親の生活の安心と経営の安定を両立させるスキームの提案</li><li>非上場株式を信託財産とする際の株主名簿の書換え、株式譲渡承認など会社法上の実務手続き</li></ul>
 <hr>※本セミナーは全国経友会と株式会社東京アプレイザルとの共同開催となります。</div>
         <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0337.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">斎藤 竜<small>（さいとう りょう）</small></div><div class="lc-k">司法書士事務所リーガルエステート 代表司法書士</div><div class="lc-p"><p>士業・専門家など生前対策コンサルを行う「先生業」の「収益を生み出す力」を高める専門家。<br>
+        <div class="lc"><img src="img/kou_0337.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">斎藤 竜<small>（さいとう りょう）</small></div><div class="lc-k kp">司法書士事務所リーガルエステート <wbr>代表司法書士</div><div class="lc-p"><p>士業・専門家など生前対策コンサルを行う「先生業」の「収益を生み出す力」を高める専門家。<br>
 「累計400件超の家族信託を受注したリーガルエステート流営業術」をベースに集客、ブランディング、セミナー企画、実務ツール制作等生前対策コンサルに必要なノウハウを提供している。<br>
 年間６０件以上のセミナーを全国各地で行い、生前対策コンサルティングの第一人者として数多くの士業・専門家から圧倒的な支持を得ている。</p><p>■著書 士業・専門家のためのゼロからはじめる「家族信託」活用術：改訂版（税務研究会出版局）</p></div></div></div>
         <h2>開催概要</h2>
@@ -594,13 +609,13 @@ AIがパソコンの画面を見ながら、マウスやキーボードを操作
     </details>
   </div>
 </div></section>
-  <div class="apply"><b>お申し込みについて</b>　特別ご招待のお申し込み方法は、準備ができしだいこちらでご案内します。</div>
+  <div class="apply"><b>お申し込みについて</b>　特別ご招待の<wbr>お申し込み<wbr>方法は、<wbr>準備ができしだいこちらで<wbr>ご案内します。</div>
 </main>
 <footer class="sf">
   <div class="gut">
     <p class="sf-name">全国経友会<span>（全国中小企業経友会事業協同組合）</span></p>
-    <address>〒100-0006　東京都千代田区有楽町1－2－2　東宝日比谷ビル 17F<br><b>セミナー専用ダイヤル</b>　<span class="sf-tel">0120-88-7000</span>（平日9時～18時）</address>
-    <p class="sf-note">※講演内容は変更となる場合があります。あらかじめご了承ください。<br>※ご参加資格の属性以外の方や、講座の内容に競合すると考えられるサービスを提供する立場の方、その他、主催者が不適切であると判断した場合、受講をお断りさせていただく場合があります。</p>
+    <address>〒100-0006　東京都千代田区有楽町1－2－2　<span class="nw">東宝日比谷ビル 17F</span><br><b>セミナー専用ダイヤル</b>　<span class="sf-tel">0120-88-7000</span><span class="nw">（平日9時～18時）</span></address>
+    <p class="sf-note">※講演内容は<wbr>変更となる<wbr>場合があります。<wbr>あらかじめ<wbr>ご了承ください。<br>※ご参加資格の<wbr>属性以外の<wbr>方や、<wbr>講座の<wbr>内容に<wbr>競合すると<wbr>考えられる<wbr>サービスを<wbr>提供する<wbr>立場の<wbr>方、<wbr>その<wbr>他、<wbr>主催者が<wbr>不適切であると<wbr>判断した<wbr>場合、<wbr>受講を<wbr>お断りさせていただく<wbr>場合があります。</p>
   </div>
   <div class="gut sf-copy">Copyright © Zenkoku KEIYUKAI Cooperative 全国中小企業経友会事業協同組合 All Rights Reserved.</div>
 </footer>
