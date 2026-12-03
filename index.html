@@ -41,6 +41,9 @@ h1 { font-size: 30px; font-weight: 700; line-height: 1.4; color: var(--navy); le
 .orn { font-size: 11px; color: var(--kaikei); letter-spacing: .3em; margin: 8px 0 0; }
 .orn b { color: var(--red); font-weight: 400; }
 .lead { font-size: 15.5px; line-height: 1.95; margin: 14px auto 0; max-width: 36em; }
+/* あいさつ文の差出人（組合・会社の名前）：中央、紺の太字、下に金の短い線（12/03 線を名前の上から下へ移した） */
+.from { font-size: 15px; font-weight: 700; color: var(--navy); line-height: 1.75; letter-spacing: .06em; margin: 14px auto 0; }
+.from::after { content: ""; display: block; width: 44px; height: 1px; background: var(--kaikei); margin: 12px auto 0; }
 .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 22px auto 0; max-width: 760px; }
 .facts > div { background: #fff; border: 1px solid var(--kline); padding: 10px 8px 11px; min-width: 0; }
 .facts dt { font-size: 12px; color: var(--kdark); letter-spacing: .2em; border-bottom: 1px solid var(--kline); padding-bottom: 5px; margin: 0 14px 7px; }
@@ -114,6 +117,7 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
 .gaiyo dt, .gaiyo dd { border-bottom: 1px solid var(--line); padding: 9px 10px; margin: 0; line-height: 1.75; }
 .gaiyo dt { background: var(--bg3); color: var(--gray); }
 .gnote { display: block; font-size: 13.5px; color: var(--gray); }
+.vdiff { display: block; color: var(--red); margin-bottom: 2px; }   /* 赤のまま、太字にはしない（12/03） */
 .apply { font-size: 14px; border: 1px dashed var(--line2); border-radius: 4px; padding: 14px; margin-top: 26px; background: var(--bg3); }
 .apply b { color: var(--navy); }
 .sf { background: var(--bg2); border-top: 1px solid var(--line); }
@@ -162,19 +166,21 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
 <div class="banner"><img src="img/banner01.jpg" alt="謹賀新年　夜明けの富士山と梅" width="1538" height="513"></div>
 <main class="wrap">
   <div class="hero">
-    <span class="kbd">会計セミナー</span>
+    <!-- 12/03：バナーのすぐ下の「会計セミナー」の札は外し、見出しを「会計事務所のためのセミナー特別ご招待」に。
+         あいさつ文の下に、弊社のセミナーと分かるよう組合と会社の名前を入れる（仲田さんの指示） -->
     <div class="catch">お正月限定のご案内</div>
-    <h1>会計事務所のための<wbr>特別ご招待</h1>
+    <h1>会計事務所のための<wbr>セミナー特別ご招待</h1>
     <div class="orn">◇<b>◆</b>◇</div>
     <p class="lead">旧年中は<wbr>格別の<wbr>ご愛顧を<wbr>賜り、<wbr>厚く<wbr>御礼申し上げます。<br>日頃の<wbr>感謝を<wbr>込めて、<wbr>2027年1月から<wbr>開催する<br class="pcbr">会計事務所向け<wbr>セミナーに、<wbr>特別に<wbr>ご招待いたします。</p>
+    <p class="from"><span class="nw">全国中小企業経友会事業協同組合</span><br><span class="nw">保険サービスシステムＨＤ株式会社</span></p>
     <dl class="facts">
-      <div><dt>開催</dt><dd>2027年1月〜2月<small>10講座</small></dd></div>
-      <div><dt>会場</dt><dd>東宝日比谷ビル17F<small>東京（有楽町／日比谷）</small></dd></div>
+      <div><dt>開催</dt><dd>2027年1月〜2月<small>11講座</small></dd></div>
+      <div><dt>会場</dt><dd>東宝日比谷ビル17F<small>東京（有楽町／日比谷）<br>※⁠一部会場が<wbr>異なります</small></dd></div>
       <div><dt>対象</dt><dd>会計事務所<small>所長・所員の皆様</small></dd></div>
       <div class="feeb"><dt>受講料</dt><dd>特別ご招待</dd></div>
     </dl>
   </div>
-  <nav class="mnav" aria-label="開催月"><a href="#m1">1月<span class="n">6</span></a><a href="#m2">2月<span class="n">4</span></a></nav>
+  <nav class="mnav" aria-label="開催月"><a href="#m1">1月<span class="n">6</span></a><a href="#m2">2月<span class="n">5</span></a></nav>
   <section id="m1"><h2 class="mh">2027年1月<span class="mn">6件</span></h2>
 <div class="card" id="no5622" style="--k:#b59b5c">
   <div class="rail rl2"><div class="rdl"><span class="rd">1/13<small>（水）</small></span></div><div class="rtm">13:00〜14:30</div></div>
@@ -454,7 +460,7 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
       </div>
     </details>
   </div>
-</div></section><section id="m2"><h2 class="mh">2027年2月<span class="mn">4件</span></h2>
+</div></section><section id="m2"><h2 class="mh">2027年2月<span class="mn">5件</span></h2>
 <div class="card" id="no5693" style="--k:#b59b5c">
   <div class="rail rl2"><div class="rdl"><span class="rd">2/1<small>（月）</small></span></div><div class="rtm">14:00〜16:10</div></div>
   <div class="face"><img src="img/kou_0469.jpg" alt="" width="90" height="120" loading="lazy"></div>
@@ -623,6 +629,46 @@ AIがパソコンの画面を見ながら、マウスやキーボードを操作
           <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
           <dt>受講料</dt><dd>特別ご招待</dd>
           <dt>セミナーNo</dt><dd>5710</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5605" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/19<small>（金）</small></span></div><div class="rtm">13:30〜15:00</div></div>
+  <div class="face"><img src="img/kou_0647.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（銀座）</span></div>
+    <div class="catch kp">〜AIが<wbr>変える<wbr>「採用・組織・経営」<wbr>〜</div>
+    <div class="ttl kp"><span class="tlink nolink">『3兆円企業』と<wbr>『1人+AI企業』<wbr>両方を<wbr>経営して<wbr>見えた<wbr>会社の<wbr>未来</span></div>
+    <div class="lect"><img class="lim" src="img/kou_0647.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">川邊 健太郎</span><span class="kata">前LINEヤフー代表取締役会長／<wbr>AIソロプレナー</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>
+検索やメッセージアプリなど国内最大級のインターネットサービスを手がけるLINEヤフー株式会社。従業員約3万人を擁するこの企業で代表取締役会長を務めたのが川邊健太郎氏です。<br>
+その氏が2026年6月に任期満了で退任した後に選んだのは、社員を一人も雇わず、AIを相棒に事業を営む「AIソロプレナー」としての起業でした。「リスキリングよりもアンラーニングを優先し、転生したぐらいの感覚でイチから」と語る川邊氏に、巨大組織と一人＋AIの両方を経営したからこそ見える、これからの会社のかたちを語っていただきます。
+</p>
+<hr>
+<h3>■講演内容</h3>
+<p><strong>【1】「人を増やして伸ばす経営」と「増やさずに伸ばす経営」の違い<br>
+【2】なぜ退任後に「従業員ゼロ」での起業を選んだのか<br>
+【3】経理・法務・開発・市場調査を任せる「AIエージェント」の組み方<br>
+【4】AIが人の仕事を担うとき、採用と組織はどう変わるのか<br>
+【5】中小企業が「1人＋AI」の生産性を自社に取り込むために必要なこと<br></strong></p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0647.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">川邊 健太郎<small>（かわべ けんたろう）</small></div><div class="lc-k kp">前LINEヤフー代表取締役会長／<wbr>AIソロプレナー</div><div class="lc-p"><p>1974年生まれ。青山学院大学法学部在学中の1995年に電脳隊を設立し、学生起業家として日本のインターネット黎明期を駆け抜ける。2000年に電脳隊、P.I.M、 Yahoo! JAPANとの合併に伴いヤフー株式会社に入社し、Yahoo!モバイル・Yahoo!ニュース・GYAOなど数々の主力サービスを牽引。2018年に代表取締役社長 CEOに就任し、2023年よりLINEヤフー株式会社 代表取締役会長を務める。会長時代には政府の総理直轄の「新しい資本主義実現会議」や「規制改革会議」の委員なども務め、日本全体の成長戦略にも参与した。</p><p>経営者としての顔のほか、猟師・漁師としても活動する異色の実業家。「おもろい事をオモロイ仲間と」、「思い出ドリブン」をモットーに、テクノロジーと自然の両軸で「ウェルビーイングに生きること」を追求する。2026年6月のLINEヤフー代表取締役退任後は、AIソロプレナーとして「AIとの起業」を予定している。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月19日（金）13:30〜15:00<span class="gnote">受付 13:00〜</span></dd>
+          <dt>会場</dt><dd><span class="vdiff kp">※通常の<wbr>セミナーとは<wbr>会場・<wbr>開催時間が<wbr>異なりますので、<wbr>ご注意ください。</span><b>銀座フェニックスプラザ</b><span class="gnote">東京都中央区銀座3-9-11</span><span class="gnote">地下鉄各線「銀座駅」A12出口徒歩2分</span></dd>
+          <dt>対象</dt><dd>経営者様 限定</dd>
+          <dt>定員</dt><dd>200名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5605</dd>
         </dl>
       </div>
     </details>
