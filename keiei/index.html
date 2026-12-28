@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>新春 特別ご招待セミナー</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<style>
+
+:root {
+  --text: #1e293b; --navy: #1e3a8a; --blue: #0284c7; --gray: #475569; --line: #e2e8f0; --line2: #cbd5e1;
+  --bg: #ffffff; --bg2: #f1f5f9; --bg3: #f8fafc; --kaikei: #b59b5c; --red: #c0504d;
+  --kpale: #faf7f0; --kline: #e7dcc3; --kdark: #8a7140;
+  --font: "Noto Sans JP", "Hiragino Kaku Gothic Pro", "Yu Gothic", Meiryo, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { font-family: var(--font); color: var(--text); background: var(--bg); line-height: 1.7; }
+a { color: var(--blue); }
+.gut { max-width: 1120px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.kari { background: var(--navy); color: #fff; font-size: 12.5px; text-align: center; padding-block: 5px; }
+.kari b { background: #fff; color: var(--navy); border-radius: 4px; padding: 0 6px; margin-right: 8px; font-size: 11.5px; }
+.sh { background: #fff; border-top: 3px solid var(--blue); border-bottom: 1px solid var(--line); }
+.sh .gut { min-height: 64px; display: flex; align-items: center; }
+.sh-txt { display: flex; flex-direction: column; line-height: 1.25; }
+.sh-owner { font-size: 13px; font-weight: 500; color: var(--gray); letter-spacing: .1em; }
+.sh-name { font-size: 22px; font-weight: 700; color: var(--navy); letter-spacing: .08em; }
+.banner { background: var(--bg3); border-bottom: 1px solid var(--line); }
+.banner img { display: block; width: 100%; max-width: 1120px; height: auto; margin: 0 auto; aspect-ratio: 1538 / 513; }
+.wrap { max-width: 880px; margin: 0 auto; padding-block: 24px 60px; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+
+.hero { text-align: center; background: var(--kpale); border-top: 4px double var(--kaikei); border-bottom: 4px double var(--kaikei);
+  padding: 28px 20px 26px; margin: 4px 0 26px; }
+.kbd { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: var(--kaikei); border-radius: 4px; padding: 0 10px; letter-spacing: .08em; }
+.hero .catch { display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 15px; color: var(--kdark); font-weight: 500; letter-spacing: .12em; margin-top: 12px; }
+.hero .catch::before, .hero .catch::after { content: ""; width: 44px; height: 1px; background: var(--kaikei); }
+h1 { font-size: 30px; font-weight: 700; line-height: 1.4; color: var(--navy); letter-spacing: .06em; margin: 6px 0 0; text-wrap: balance; }
+.orn { font-size: 11px; color: var(--kaikei); letter-spacing: .3em; margin: 8px 0 0; }
+.orn b { color: var(--red); font-weight: 400; }
+.lead { font-size: 15.5px; line-height: 1.95; margin: 14px auto 0; max-width: 36em; }
+
+.from { font-size: 15px; font-weight: 700; color: var(--navy); line-height: 1.75; letter-spacing: .06em; margin: 14px auto 0; }
+.from::after { content: ""; display: block; width: 44px; height: 1px; background: var(--kaikei); margin: 12px auto 0; }
+.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 22px auto 0; max-width: 760px; }
+.facts > div { background: #fff; border: 1px solid var(--kline); padding: 10px 8px 11px; min-width: 0; }
+.facts dt { font-size: 12px; color: var(--kdark); letter-spacing: .2em; border-bottom: 1px solid var(--kline); padding-bottom: 5px; margin: 0 14px 7px; }
+.facts dd { margin: 0; font-size: 15.5px; font-weight: 700; color: var(--navy); line-height: 1.45; }
+.facts dd small { display: block; font-size: 12.5px; font-weight: 400; color: var(--gray); margin-top: 2px; }
+.facts .feeb dd { color: var(--red); font-size: 17px; padding-top: 4px; }
+.mnav { justify-content: center; }
+.lb { display: inline-block; min-width: 5.2em; text-align: center; font-size: 12px; border: 1px solid var(--line2); padding: 0 6px; color: var(--gray); background: #fff; line-height: 1.6; }
+.mnav { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 6px; }
+.mnav a { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; color: var(--navy); background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 999px; padding: 3px 14px; text-decoration: none; }
+.mnav a:hover, .mnav a:focus-visible { border-color: var(--blue); outline: none; }
+.mnav .n { font-size: 12px; color: var(--gray); }
+h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-weight: 700; color: var(--navy); letter-spacing: .05em; margin: 34px 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--blue); scroll-margin-top: 12px; }
+.mn { font-size: 13px; font-weight: 400; color: var(--gray); }
+.card { display: flex; gap: 16px; border: 1px solid var(--line); border-left: 5px solid var(--k); border-radius: 6px; padding: 16px 16px 16px 14px; margin-bottom: 14px; background: #fff; scroll-margin-top: 12px; }
+.rl2 { flex: none; border-right: 1px solid var(--line); padding-right: 12px; }
+.rail.rl2 { width: 97px; text-align: left; font-feature-settings: "palt"; }
+.rl2 .rdl span { font-size: 17px; font-weight: 700; white-space: nowrap; line-height: 1.45; }
+.rl2 .rdl small { font-size: 12.5px; font-weight: 400; }
+.rl2 .rtm { font-size: 13px; color: var(--gray); margin-top: 6px; white-space: nowrap; }
+.face { width: 68px; flex: none; align-self: flex-start; }
+.face img { display: block; width: 100%; height: auto; border-radius: 2px; }
+.body { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.badges { margin-bottom: 5px; }
+.venue { display: inline-block; font-size: 11.5px; background: var(--bg2); border: 1px solid var(--bg2); border-radius: 4px; padding: 0 7px; margin-right: 6px; font-weight: 500; }
+.tag { display: inline-block; font-size: 11.5px; border: 1px solid #94a3b8; border-radius: 4px; padding: 0 7px; margin-right: 4px; color: var(--gray); }
+.card .catch { font-size: 14.5px; color: var(--navy); font-weight: 500; line-height: 1.5; }
+.ttl { font-size: 19px; font-weight: 700; line-height: 1.4; color: var(--blue); margin-top: 2px; }
+.ttl a.tlink { color: var(--blue); text-decoration: none; }
+.ttl a.tlink:hover { text-decoration: underline; text-underline-offset: 3px; }
+.lect { font-size: 15.5px; font-weight: 700; margin-top: 5px; }
+.lect + .lect { margin-top: 0; }
+.lect .kata { font-size: 13px; font-weight: 400; color: var(--gray); margin-left: .9em; }
+.lim { display: none; }
+
+.kp, .lect, .hero, .kari, .sf, .apply { word-break: keep-all; overflow-wrap: anywhere; }
+.nw { white-space: nowrap; }
+.meta { display: grid; grid-template-columns: max-content 1fr; gap: 5px 10px; margin: 10px 0 0; font-size: 14px; align-items: start; }
+.meta dt { line-height: 1.5; padding-top: 1px; } .meta dd { margin: 0; }
+.fee { font-weight: 700; color: var(--red); }
+
+.act { margin-top: 12px; }
+.abtn { display: inline-block; background: #c62828; color: #fff; font-size: 15px; font-weight: 700; letter-spacing: .06em; text-decoration: none;
+  border-radius: 4px; padding: 10px 28px; box-shadow: 0 1px 0 rgba(0,0,0,.12); }
+.abtn::after { content: "›"; margin-left: 10px; font-weight: 400; }
+.abtn:hover { background: #a82020; }
+.abtn:focus-visible { outline: 3px solid #f4b4b4; outline-offset: 2px; }
+.anote { display: block; font-size: 13px; color: var(--gray); margin-top: 6px; }
+.more { margin-top: 10px; border-top: 1px dashed var(--line2); padding-top: 6px; }
+.more summary { cursor: pointer; font-size: 14px; color: var(--blue); font-weight: 500; list-style: none; display: inline-flex; align-items: center; gap: 4px; }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::before { content: "＋"; }
+.more[open] summary::before { content: "－"; }
+.more summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.detail h2 { font-size: 16px; font-weight: 700; color: var(--navy); margin: 22px 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--blue); }
+.detail h2:first-child { margin-top: 12px; }
+.honbun { font-size: 15px; line-height: 1.85; }
+.honbun p { margin: 0 0 1em; }
+.honbun h3 { font-size: 16px; color: var(--navy); margin: 1.4em 0 .5em; line-height: 1.5; }
+.honbun h3:first-child { margin-top: 0; }
+.honbun ul, .honbun ol { margin: 0 0 1em; padding-left: 1.5em; } .honbun li { margin-bottom: .45em; }
+.honbun hr { border: 0; border-top: 1px solid var(--line); margin: 1em 0; }
+.lc { display: flex; gap: 16px; align-items: flex-start; padding: 4px 0 16px; }
+.lc + .lc { border-top: 1px solid var(--line); padding-top: 16px; }
+.lc img { width: 90px; flex: none; border-radius: 3px; display: block; height: auto; }
+.lc-b { flex: 1; min-width: 0; }
+.lc-n { font-size: 17px; font-weight: 700; line-height: 1.4; } .lc-n small { font-size: 13px; font-weight: 400; margin-left: 2px; }
+.lc-k { font-size: 14.5px; margin: 2px 0 6px; line-height: 1.6; }
+.lc-p { font-size: 14.5px; line-height: 1.85; } .lc-p p { margin: 0 0 .6em; }
+.gaiyo { display: grid; grid-template-columns: 8em minmax(0, 1fr); border-top: 1px solid var(--line); font-size: 14.5px; margin: 0; }
+.gaiyo dt, .gaiyo dd { border-bottom: 1px solid var(--line); padding: 9px 10px; margin: 0; line-height: 1.75; }
+.gaiyo dt { background: var(--bg3); color: var(--gray); }
+.gnote { display: block; font-size: 13.5px; color: var(--gray); }
+.vdiff { display: block; color: var(--red); margin-bottom: 2px; }   
+.apply { font-size: 14px; border: 1px dashed var(--line2); border-radius: 4px; padding: 14px; margin-top: 26px; background: var(--bg3); }
+.apply b { color: var(--navy); }
+.sf { background: var(--bg2); border-top: 1px solid var(--line); }
+.sf .gut { padding-block: 26px 12px; }
+.sf-name { font-weight: 700; margin: 0 0 6px; font-size: 15px; } .sf-name span { font-weight: 400; font-size: 13px; }
+.sf address { font-style: normal; font-size: 13.5px; line-height: 1.8; }
+.sf-tel { font-weight: 700; color: var(--blue); user-select: all; }
+.sf-note { font-size: 12px; color: var(--gray); margin: 12px 0 0; }
+.sf-copy { font-size: 12px; color: var(--gray); padding-block: 10px 18px; }
+@media (max-width: 640px) {
+  .sh-name { font-size: 18px; }
+  h1 { font-size: 22px; letter-spacing: .02em; }
+  .hero { padding: 22px 14px 20px; }
+  .lead { font-size: 14.5px; text-align: left; }
+  .pcbr { display: none; }
+  .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .facts dd { font-size: 14.5px; }
+  .wrap { padding-block: 14px 40px; }
+  
+  .card { display: block; padding: 12px 14px 14px 13px; }
+  .rail.rl2 { width: auto; display: flex; align-items: baseline; gap: 12px; border-right: 0; padding: 0 0 8px; margin-bottom: 10px; border-bottom: 1px solid var(--line); }
+  .rl2 .rdl span { font-size: 17px; }
+  .rl2 .rtm { margin-top: 0; font-size: 14px; }
+  .face { display: none; }
+  .ttl { font-size: 17.5px; }
+  .lect { display: flex; align-items: center; gap: 10px; font-size: 15px; margin-top: 10px; }
+  .lect + .lect { margin-top: 8px; }
+  .lim { display: block; width: 44px; height: auto; flex: none; border-radius: 2px; }
+  .lt { min-width: 0; }
+  .lect .kata { display: block; margin-left: 0; font-size: 12.5px; line-height: 1.5; }
+  
+  .lc { display: block; }
+  .lc::after { content: ""; display: block; clear: both; }
+  .lc img { float: left; width: 72px; margin: 4px 12px 6px 0; }
+  .lc-b { min-width: 0; }
+  .meta dt.fee-l { display: none; } .meta dd.fee { grid-column: 1 / -1; }
+  .lc img { width: 72px; }
+  .gaiyo { grid-template-columns: 6.5em minmax(0, 1fr); }
+  .abtn { display: block; text-align: center; padding: 12px 16px; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+</head>
+<body>
+<div class="banner"><img src="img/banner01.jpg" alt="謹賀新年　夜明けの富士山と梅" width="1538" height="513"></div>
+<main class="wrap">
+  <div class="hero">
+        <div class="catch">お正月限定のご案内</div>
+    <h1>経営者のための<wbr>セミナー特別ご招待</h1>
+    <div class="orn">◇<b>◆</b>◇</div>
+    <p class="lead">旧年中は<wbr>格別の<wbr>ご愛顧を<wbr>賜り、<wbr>厚く<wbr>御礼申し上げます。<br>日頃の<wbr>感謝を<wbr>込めて、<wbr>2027年1月20日から<wbr>開催する<br class="pcbr">経営者向け<wbr>セミナーに、<wbr>特別に<wbr>ご招待いたします。</p>
+    <p class="from"><span class="nw">全国中小企業経友会事業協同組合</span><br><span class="nw">保険サービスシステムＨＤ株式会社</span></p>
+    <dl class="facts">
+      <div><dt>開催</dt><dd>2027年1月〜2月<small>15講座</small></dd></div>
+      <div><dt>会場</dt><dd>東宝日比谷ビル17F<small>東京（有楽町／日比谷）<br>※⁠一部会場が<wbr>異なります</small></dd></div>
+      <div><dt>対象</dt><dd>経営者<small>経営幹部の皆様</small></dd></div>
+      <div class="feeb"><dt>受講料</dt><dd>特別ご招待</dd></div>
+    </dl>
+  </div>
+  <nav class="mnav" aria-label="開催月"><a href="#m1">1月<span class="n">7</span></a><a href="#m2">2月<span class="n">11</span></a></nav>
+  <section id="m1"><h2 class="mh">2027年1月<span class="mn">7件</span></h2>
+<div class="card" id="no5610" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">1/20<small>（水）</small></span></div><div class="rtm">16:00〜18:00</div></div>
+  <div class="face"><img src="img/kou_0653.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
+    <div class="catch kp">事業承継を<wbr>成功させるための</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/w7sd4m6BCT6Ne6H7h8jjdq?pr=Mailmag" target="_blank" rel="noopener">組織の<wbr>リニューアルセミナー</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0653.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">松下 智明</span><span class="kata">株式会社CMS <wbr>代表取締役</span></div></div><div class="lect"><img class="lim" src="img/kou_0652.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">長谷川 吉孝</span><span class="kata">株式会社SCS <wbr>代表取締役</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/w7sd4m6BCT6Ne6H7h8jjdq?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><h3>成功するかは、承継の5年前に決まる。</h3><p>事業承継において、人脈・ノウハウ・信頼が「社長個人」に紐付いたままでは、承継した途端に会社の力が落ちかねません。通常５～10年の期間が必要とされる事業承継は、後継者の育成と同時に組織を作り変える準備をはじめねばなりません。その設計図のつくり方と、新組織に適性ある人材を計画的に集める方法を、2人の専門家が実例を交えてお伝えします。</p><p><strong>第1部　組織を診断し、リニューアルの設計図を描く</strong><br></p><ol><li><strong>事業承継が失敗する理由</strong></li><li><strong>なぜ社長が現場を離れると業績が落ちるのか</strong></li><li><strong>売上3億・10億・30億円。組織成長の壁</strong></li><li><strong>ある中小企業の衝撃の事例</strong></li><li><strong>組織リニューアルの進め方<br></strong></li></ol><strong>第2部　承継前の3年間で「適性ある人材」を集める<br><ol><li><strong>中小企業の採用が失敗する原因</strong></li><li><strong>攻めの採用の本質</strong></li><li><strong>本気度で取り組む。採用の実践ステップ</strong></li><li><strong>中小企業の最適採用スキーム</strong></li><li><strong>中期計画と3年採用カレンダーの設計</strong></li></ol></strong></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0653.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">松下 智明<small>（まつした ともあき）</small></div><div class="lc-k kp">株式会社CMS <wbr>代表取締役</div><div class="lc-p"><p>1966年広島県生まれ。リクルートに入社後、250社以上の採用・教育支援に従事し、うち60社が株式公開に至るなど「成長支援」のスペシャリストです。2002年に独立後は、1,700社を超える中小企業の経営支援に携わり、「成長の壁」を突破する実践的なコンサルティングを展開。かつては「人の半分働き、3倍稼ぐ」をモットーにパートナーと歩むも、手痛い失敗を経験。その挫折から「社長が現場を離れ、組織を伸ばす」真の経営の重要性に気付く。ダイヤモンド社等から多数の著書を出版し、売上3億、10億、30億円の壁に挑む経営者の伴走者として私の失敗の積み重ねから確立した「成功する事業承継」をわかりやすく丁寧にお伝えいたします。</p></div></div></div><div class="lc"><img src="img/kou_0652.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">長谷川 吉孝<small>（はせがわ よしたか）</small></div><div class="lc-k kp">株式会社SCS <wbr>代表取締役</div><div class="lc-p"><p>大手飲食サービス企業にて採用・人材領域の最前線でキャリアを積んだ後、株式会社SCSを設立。「中小企業に大手と同じ採用力を」を理念に掲げ、11年にわたり延べ50社以上の採用支援を手がける。採用ペルソナ設計から理念共感型の採用ランディングページ構築、Google広告による「攻めの採用」の運用・改善、Air Workを活用したリスクを抑えた採用スキームの確立までを一気通貫で支援。「求人サイトに載せて待つ時代は終わった。採用は営業と同じ。こちらから採りに行く時代です」が信条。中小企業の現場を知り尽くした実践派コンサルタントとして、多くの経営者から信頼を集めている。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年1月20日（水）16:00〜18:00<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F セミナールーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営者様 限定</dd>
+          <dt>定員</dt><dd>40名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5610</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5685" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">1/25<small>（月）</small></span></div><div class="rtm">16:00〜17:30</div></div>
+  <div class="face"><img src="img/kou_0665.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
+    <div class="catch kp">〜規模を<wbr>追わずに<wbr>強くなる<wbr>〜</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/Vb8pMbFXAk5EqbwqmwCo8v?pr=Mailmag" target="_blank" rel="noopener">小さな<wbr>会社を<wbr>強くする<wbr>マーケティング思考</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0665.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">岩崎 邦彦</span><span class="kata">静岡県立大学 <wbr>経営情報学部 <wbr>教授・<wbr>学長補佐・<wbr>地域経営研究センター長</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/Vb8pMbFXAk5EqbwqmwCo8v?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>　「人が少ない」「設備が足りない」「資金力が乏しい」だから厳しい――小さな会社でよく聞かれる声です。ところが、全国の中小企業を対象にした調査からは、規模の小ささこそが強みになるという、逆の姿が見えてきます。岩崎邦彦氏は、静岡県立大学経営情報学部の教授として地域や中小企業のマーケティングを研究し、『小さな会社を強くするブランドづくりの教科書』などの著書でも知られています。<br>
+　本セミナーでは、消費者・経営者・廃業者に行った独自の調査データをもとに、小さな会社の方向性をお話しいただきます。
+</p>
+<hr>
+<h3>講演内容</h3>
+<p><strong>【１】小さな会社は、大企業の縮小版ではない<br>
+【２】経営者1000人の調査が示す、伸びている小さな会社の共通点<br>
+【３】スモールビジネス経営を成功に導くマインドセット<br>
+【４】廃業した経営者434人の調査からわかった、明暗の分かれ目<br>
+【５】幸せなスモールビジネスの条件</strong></p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0665.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">岩崎 邦彦<small>（いわさき くにひこ）</small></div><div class="lc-k kp">静岡県立大学 <wbr>経営情報学部 <wbr>教授・<wbr>学長補佐・<wbr>地域経営研究センター長</div><div class="lc-p"><p>静岡県立大学 経営情報学部 教授・学長補佐・地域経営研究センター長。<br>
+専攻は、マーケティング。とくに、地域や中小企業に関するマーケティングを主な研究テーマとしている。<br>
+これらの業績により、日本地域学会賞、日本観光研究学会賞、世界緑茶協会学術研究大賞、日本印刷学会賞などを受賞。<br>
+著書に、「小さな会社を強くするブランドづくりの教科書」「引き算する勇気」「地域引力を高める 観光ブランドの教科書」「農業のマーケティング教科書」「世界で勝つブランドをつくる」などがある。近著は「小さな会社を強くするマーケティング思考」（いずれも、日本経済新聞出版）。<br>
+公職は、静岡県 地域づくりアドバイザー、中小企業診断士 国家試験 試験委員、世界緑茶コンテスト審査員、静岡市 商業振興審議会 会長、静岡市茶どころ日本一委員会委員長など。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年1月25日（月）16:00〜17:30<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F セミナールーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営者様 限定</dd>
+          <dt>定員</dt><dd>40名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5685</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5738" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">1/26<small>（火）</small></span></div><div class="rtm">13:00〜14:30</div></div>
+  <div class="face"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
+    <div class="catch kp">～税理士と<wbr>バックオフィス業務改善の<wbr>専門家による、<wbr>経営者のための<wbr>90分～</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/3ZLJq5snkLcDmWerbLAFWb?pr=Mailmag" target="_blank" rel="noopener">経理・<wbr>バックオフィスの<wbr>AI自動化と、<wbr>その<wbr>前に<wbr>整える<wbr>セキュリティ</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div><div class="lect"><img class="lim" src="img/kou_0381.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">世戸口 逸人</span><span class="kata">はてな<wbr>ベース株式会社 <wbr>代表取締役</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/3ZLJq5snkLcDmWerbLAFWb?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>経理やバックオフィスの仕事は、AIでどこまで自動化できるのか。<br>
+税理士の荒井悠輔氏が、AIによる経理・バックオフィスの自動化をコンパクトに解説します。<br>
+あわせて、はてなベース株式会社 代表取締役の世戸口逸人氏が、自動化を進める前に整えておきたいセキュリティをお話しします。<br>
+2つのテーマを1回で押さえたい経営者・経営幹部の方のための90分です。</p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k kp">税理士法人ベリーベスト <wbr>税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div><div class="lc"><img src="img/kou_0381.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">世戸口 逸人<small>（せとぐち はやと）</small></div><div class="lc-k kp">はてな<wbr>ベース株式会社 <wbr>代表取締役</div><div class="lc-p"><p>大手監査法人で監査業務に従事した後、ベンチャー企業で経理をはじめとするバックオフィス業務全般を経験。現場で痛感した「経理の非効率」を解決すべく、2023年2月にはてなベース株式会社を設立。「会計×IT」を武器に、freee会計・kintoneを中核とした経理業務の自動化・バックオフィス業務改善（BPR）を、スタートアップから上場準備企業まで数多く手がける。近年はAI・BIツールを活用した経営データの可視化や生成AI研修にも注力し、freee社監修の「速習freee会計研修」では制作パートナーを務めるなど、経理のデジタル人材育成にも尽力。グループに税理士事務所・社会保険労務士事務所を擁し、制度対応から業務設計・システム実装までを一気通貫で支援している。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年1月26日（火）13:00〜14:30<span class="gnote">受付 12:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営・幹部役員様 限定</dd>
+          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5738</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5653" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">1/26<small>（火）</small></span></div><div class="rtm">16:00〜17:30</div></div>
+  <div class="face"><img src="img/kou_0284.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
+    <div class="catch kp">社労士が<wbr>解説。<wbr>AIを<wbr>活用して、<wbr>効率的に！</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/EJ9ZhDAJH5eZePrrTP5vBA?pr=Mailmag" target="_blank" rel="noopener">自社に<wbr>マッチする<wbr>助成金の<wbr>見つけ<wbr>方</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0284.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">久保田 俊史</span><span class="kata">全国経友会 <wbr>特定社会保険労務士</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/EJ9ZhDAJH5eZePrrTP5vBA?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><h3>使える助成金・税制、見落としていませんか？</h3><p>助成金はたとえ支給要件を満たしていても、自ら見つけて申請しない限りはもらえません。ですが最新の情報を自社で集め続けるのは困難です。AIで自社にマッチする助成金を探す方法をご案内します。</p><h3>講座内容</h3><ol><li><strong>使える助成金をAIで洗い出す</strong>：社員構成と今後の予定から、使える可能性のある制度を一覧に</li><li><strong>税制優遇も同時に確認する</strong>：設備投資の予定から、即時償却・税額控除が使えるかを確認</li><li><strong>何をいつまでにやるかを管理する</strong>：規程の改定から申請までを年間スケジュールに。期限前にAIがお知らせ</li><li><strong>採用に効く厚労省の認定を狙う</strong>：えるぼし・くるみん・ユースエール ― 求人票・HPに認定マークを載せ、応募を増やす</li><li><strong>申請の前に、労務の法令順守を点検</strong>：就業規則・労働時間の管理・未払い残業代 ― 違反があると不支給にも</li></ol><p><strong>ご参加の方 限定特典</strong>：セミナー後に御社の状況をお伺いし、使える可能性のある制度と申請までにやることを、無料で一覧にしてお返しします。<br>※お預かりした資料は、この確認の目的にのみ使用します。</p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0284.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">久保田 俊史<small>（くぼた としふみ）</small></div><div class="lc-k kp">全国経友会 <wbr>特定社会保険労務士</div><div class="lc-p"><p>銀行、会計事務所勤務を経て、中小企業経営者のための労務コンサルタントに。前職の経験も活かし、労務に留まらない幅広い分野・角度からの提案に定評がある。労務管理に関連する資格を多数保有すると同時に法改正の情報収集を得意としている。</p><p>特定社会保険労務士／CFP・FP技能士1級／第1種メンタルヘルスマネジメント／ハラスメント防止コンサルタント／第1種衛生管理者／DCプランナー1級／年金アドバイザー2級有資格者<br>
+全国経友会（全国中小企業経友会事業協同組合）特定社会保険労務士。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年1月26日（火）16:00〜17:30<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営者様限定（社長またはNo.2の方）</dd>
+          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5653</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5739" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">1/27<small>（水）</small></span></div><div class="rtm">13:00〜14:30</div></div>
+  <div class="face"><img src="img/kou_0381.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
+    <div class="catch kp">～手口を<wbr>知れば、<wbr>打つ<wbr>手が<wbr>見える。<wbr>自社で<wbr>今日できる<wbr>対策まで<wbr>～</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/CFUCXGmN6Np3yu3KREAcmh?pr=Mailmag" target="_blank" rel="noopener">経営者のための<wbr>サイバーセキュリティの<wbr>基本</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0381.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">世戸口 逸人</span><span class="kata">はてな<wbr>ベース株式会社 <wbr>代表取締役</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/CFUCXGmN6Np3yu3KREAcmh?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>最近ニュースになるサイバー攻撃の手口を、経営者が知っておくべき範囲に絞って解説し、自社で今日できる対策までお伝えします。<br>
+身近なものにたとえながら、初めての方にも伝わるようにお話しします。<br>
+扱う手口の例：ランサムウェア、標的型攻撃メール・ビジネスメール詐欺、パスワードの総当たり など<br>
+講演のあとに、自社の状況をチェックする時間と質疑の時間を設けます。</p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0381.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">世戸口 逸人<small>（せとぐち はやと）</small></div><div class="lc-k kp">はてな<wbr>ベース株式会社 <wbr>代表取締役</div><div class="lc-p"><p>大手監査法人で監査業務に従事した後、ベンチャー企業で経理をはじめとするバックオフィス業務全般を経験。現場で痛感した「経理の非効率」を解決すべく、2023年2月にはてなベース株式会社を設立。「会計×IT」を武器に、freee会計・kintoneを中核とした経理業務の自動化・バックオフィス業務改善（BPR）を、スタートアップから上場準備企業まで数多く手がける。近年はAI・BIツールを活用した経営データの可視化や生成AI研修にも注力し、freee社監修の「速習freee会計研修」では制作パートナーを務めるなど、経理のデジタル人材育成にも尽力。グループに税理士事務所・社会保険労務士事務所を擁し、制度対応から業務設計・システム実装までを一気通貫で支援している。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年1月27日（水）13:00〜14:30<span class="gnote">受付 12:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営・幹部役員様 限定</dd>
+          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5739</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5619" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">1/28<small>（木）</small></span></div><div class="rtm">16:00〜17:30</div></div>
+  <div class="face"><img src="img/kou_0657.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
+    <div class="catch kp">ブックライター上阪徹プロデュース講演</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/nBXVKw5V9uZxhhStHga7w3?pr=Mailmag" target="_blank" rel="noopener">AI時代の<wbr>上司力〜人を<wbr>育て<wbr>活かし、<wbr>経営成果を<wbr>最大化する<wbr>〜</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0657.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">前川 孝雄</span><span class="kata">株式会社FeelWorks <wbr>代表取締役</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/nBXVKw5V9uZxhhStHga7w3?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>
+生成ＡＩの浸透が仕事の現場を大きく変えようとしています。しかし、どんなにツールが高度化しても、人を育て活かすのは人間。さらに言えば、上司であり、経営トップです。<br>
+むしろＡＩによる万能感が広がる中で、今こそ人間の力、上司や経営者のマネジメントの力が問われている時代なのかもしれません。<br>
+リクルートで「リクナビ」「ケイコとマナブ」「就職ジャーナル」などの編集長を経て、2008年に「人を大切に育て活かす社会づくりへの貢献」を志に株式会社FeelWorksを創業。独自開発した「上司力®研修」シリーズなどで500社以上の人材育成を支援してきた前川孝雄氏にお話をいただきます。
+</p>
+<hr>
+<h3>■働きがいのある組織、人が辞めない組織を作る</h3>
+<p><strong>□「指示待ち」「積極性がない」は本当？<br>
+□若者たちは、出世したくないわけではない<br>
+□ワーママには配慮は必要。が、遠慮は無用<br>
+□「働きやすさ」よりも、「働きがい」創出を<br>
+□指示・管理より、共感・支援<br>
+□業績目標管理より、目的・意義の追求を<br>
+□ワクワクする組織ビジョンを作る　ほか<br></strong></p>
+<p>※「上司力」は株式会社FeelWorksの登録商標です。</p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0657.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">前川 孝雄<small>（まえかわ たかお）</small></div><div class="lc-k kp">株式会社FeelWorks <wbr>代表取締役</div><div class="lc-p"><p>1966年、兵庫県明石市生まれ。大阪公立大学、早稲田大学ビジネススクール卒業。リクルートで「リクナビ」「ケイコとマナブ」「就職ジャーナル」などの編集長を経て、2008年に「人を大切に育て活かす社会づくりへの貢献」を志にFeelWorks創業。「日本の上司を元気にする」をビジョンに研修事業と出版事業を営む。独自開発した「上司力®︎研修」シリーズなどで大企業を中心に500社以上の人材育成を支援。2011年から青山学院大学兼任講師。著書に『心が動くマネジメント物語〜誰も教えてくれなかった管理職の喜び18話』ほか多数。<br>
+※「上司力」は株式会社FeelWorksの登録商標です。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年1月28日（木）16:00〜17:30<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F セミナールーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営者様 限定</dd>
+          <dt>定員</dt><dd>50名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5619</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5749" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">1/29<small>（金）</small></span></div><div class="rtm">16:00〜17:00</div></div>
+  <div class="face"><img src="img/kou_0519.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
+    <div class="catch kp">社労士が<wbr>実演！ <wbr>競合分析から<wbr>求人票・<wbr>自社採用サイト・<wbr>スカウト・<wbr>書類選考・<wbr>面接まで</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/mVHRoURZ5Cq3ioYXSQbwMq?pr=Mailmag" target="_blank" rel="noopener">AIで、<wbr>採用はここまで<wbr>変わる</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0519.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">福島 正晃</span><span class="kata">保険サービスシステムHD株式会社／<wbr>保険サービスシステム社会保険労務士法人 <wbr>社会保険労務士</span></div></div><div class="lect"><img class="lim" src="img/kou_0675.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">鳥家 圭祐</span><span class="kata">採用支援コンサルタント</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/mVHRoURZ5Cq3ioYXSQbwMq?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><h3>求人を出しても、応募が来ない。日々の労務管理に追われ、採用が後回しになっていませんか</h3><p>専任の担当がいなくても、AIで人事労務の事務を減らし、その時間を採用力の強化に充てられます。社会保険労務士が、実演を交えてご説明します。</p><hr><h3>講座内容</h3><h3>採用成功に向けたAI活用</h3><ul><li><strong>AI競合分析のすすめ　膨大な求人データで他社と比べる</strong>：他社の労働条件の相場を知らないと、採用では勝てない。給与・休日・手当の順位を見える化</li><li><strong>若い世代は、AIに聞いて会社を選ぶ</strong>：これからは、AIの答えに貴社が出てくることが大切（LLMO対策）</li><li><strong>見つかって、読まれる求人票に</strong>：求人票は見られないと意味がない。検索に出る設定と、応募したくなる文章をAIで点検・添削</li><li><strong>無料の求人媒体を、AIで使いこなす</strong>：ハローワーク・Indeed・engage など、媒体に合わせてAIが原稿を書き分ける</li><li><strong>AIで、自社採用サイトがつくれる</strong>：会社案内や写真を読み込ませるだけで、たたき台ができる</li><li><strong>一人ひとりに合わせたスカウトをAIで</strong>：候補者の経歴に合わせた文面を、AIが1通ずつ書く</li><li><strong>書類選考と面接を、AIで仕組みに</strong>：評価の基準、面接の質問と評価シートをAIでつくる</li><li><strong>条件の食い違いに注意。AIで点検</strong>：求人票と就業規則・賃金規程のずれは、入社後のトラブルのもと</li></ul><h3>日々の事務を、AIで減らす（ジョブカンを例に実演します）</h3><ul><li><strong>勤怠・給与ソフトの初期設定を、AIで</strong>：就業規則を読み込ませて設定。設定項目を一つずつ入れる手間がいらない</li><li><strong>勤怠・給与等の毎月の事務を自動化</strong>：締めのたびに何日もかかっていた作業を、短い時間で終えられる（例：3日→30分）</li><li><strong>設定の記録・マニュアル化等で、事務の属人化を防ぐ</strong>：担当者が替わっても、同じように回せる。引き継ぎや問い合わせの手間が減る</li></ul><p><strong>こんな経営者の方に</strong></p><ul><li>応募が来ても、合う人がいない</li><li>給与や手当が、同業より高いか低いか分からない</li><li>採用の担当を置く余裕がない</li><li>勤怠・給与ソフトの導入や設定に、迷っている</li></ul></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0519.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">福島 正晃<small>（ふくしま まさあき）</small></div><div class="lc-k kp">保険サービスシステムHD株式会社／<wbr>保険サービスシステム社会保険労務士法人 <wbr>社会保険労務士</div><div class="lc-p"><p>採用支援特化型社労士。<br>
+中小企業向けの採用支援を得意としており、社労士としての視点を踏まえた効果的なアプローチが好評を得ている。<br>
+また年間延べ200社以上の人事・労務に関する相談に対応し、経営課題解決のためのアドバイスを行っている。</p></div></div></div><div class="lc"><img src="img/kou_0675.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">鳥家 圭祐<small>（とや けいすけ）</small></div><div class="lc-k kp">採用支援コンサルタント</div><div class="lc-p"><p>前職の労働局で7年間、企業側と求職者側の両方の窓口を経験し、年間延べ1,000人の採用支援に携わる。求職者の目線で「選ばれる求人票」をつくる助言を得意とし、中小企業の魅力を引き出して応募につなげる採用支援に定評がある。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年1月29日（金）16:00〜17:00<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F セミナールーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営者様限定</dd>
+          <dt>定員</dt><dd>15名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5749</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div></section><section id="m2"><h2 class="mh">2027年2月<span class="mn">11件</span></h2>
+<div class="card" id="no5687" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/3<small>（水）</small></span></div><div class="rtm">16:00〜17:30</div></div>
+  <div class="face"><img src="img/kou_0671.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
+    <div class="catch kp">値上げを<wbr>「交渉」から<wbr>「仕組み」へ</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/Bzh2FtmmQSDdANbNt2zB3S?pr=Mailmag" target="_blank" rel="noopener">BtoB製造業のための<wbr>「盤石な価格転嫁システム」<wbr>構築法</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0671.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">西田 雄平</span><span class="kata">株式会社西田経営 <wbr>代表取締役</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/Bzh2FtmmQSDdANbNt2zB3S?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>
+あらゆるコスト上昇が常態化するいま、値上げは特別な交渉ではなく、会社を守るための定常業務となりました。
+</p>
+<p><strong>しかし、値上げさえできればよいわけではありません。</strong></p>
+<p>
+貴社の利益は「（売価－原価）×数量」で決まります。売価を上げても、原価を正しく把握できていなければ、そもそも儲かっているかどうか分かりません。そして値上げだけに頼り、コストダウン活動から目を背ければ、やがて競争力を失います。
+</p>
+<p><strong>必要なのは、その場しのぎの値上げ交渉ではありません。</strong></p>
+<p>
+コスト上昇をすばやく原価や見積りに反映する。損益確認しながら価格交渉を行う。全社的なコストダウンに取り組む。そして、その活動を一過性で終わらせず、日常のルーティンとして回し続ける。
+</p>
+<p><strong>これが、BtoB製造業に必要な「本当の価格転嫁システム」です。</strong></p>
+<p>
+本セミナーでは、成功企業の事例を交えながら、原価・見積り・値上げ・コストダウンを一体で回し、継続的に利益を生み出す仕組みづくりについて解説します。
+</p>
+<hr>
+<h3>講座内容</h3>
+<ol>
+<li>経営のコンパス「利益一覧表」</li>
+<li>儲かる値決めに欠かせない「原価の考え方」</li>
+<li>もの作り企業が身に付けるべき「見積り技術」</li>
+<li>値上げは「準備・準備・準備」だ！</li>
+<li>「盤石な価格転嫁システム」の構築方法</li>
+</ol></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0671.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">西田 雄平<small>（にしだ ゆうへい）</small></div><div class="lc-k kp">株式会社西田経営 <wbr>代表取締役</div><div class="lc-p"><p>大学卒業後、大手精密部品メーカー・ミネベア（現ミネベアミツミ）に入社。バイヤーとして購買管理に携わり、海外駐在を経験。現地生産拠点のマネジメントや、アジア諸国の経営者との価格交渉に従事。<br>
+その後、西田経営に転じ、全国の中小製造業に「収益改善プログラム（IPP）」を導入。原価管理と値決めを軸に、製品別の採算把握から価格戦略、コスト改善までを一体で指導する。経営者と社員が、利益という共通の尺度で判断・行動する仕組みを整え、継続的な収益改善を担う人材と組織を育てる。<br>
+10年にわたり支援する従業員80名の企業では、生産量・人員が2割減少する中、営業利益を500万円から4億2,000万円へ改善。このほか数多の支援先で収益力の向上を実現している。<br>
+これまで官公庁や大手セミナー会社などで140回以上登壇。専門誌での連載・寄稿も多数。著書に『中小企業のための「値上げ・値決め」の上手なやり方がわかる本』（日本実業出版社）がある。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月3日（水）16:00〜17:30<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F セミナールーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営・幹部役員様 限定</dd>
+          <dt>定員</dt><dd>40名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5687</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5638" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/5<small>（金）</small></span></div><div class="rtm">16:00〜17:30</div></div>
+  <div class="face"><img src="img/kou_0614.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
+    <div class="catch kp">中小企業は<wbr>人がすべて。<wbr>採用で<wbr>未来が<wbr>変わります。</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/YpFftvoKZ9pZX2ExPoPioq?pr=Mailmag" target="_blank" rel="noopener">会社が<wbr>良くなる<wbr>中小企業の<wbr>採用の<wbr>ルール</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0614.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">矢島 秀悟</span><span class="kata">全国経友会 <wbr>社会保険労務士</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/YpFftvoKZ9pZX2ExPoPioq?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p><strong>良い採用、良い就業規則が、良い組織風土を育みます。<br>
+優秀な社員を上手に集めて根付かせるための労務管理術をお伝えします。</strong></p>
+<h3>優秀な社員と出会うには。</h3>
+<ul>
+<li>賃金や退職金の相場はどのくらい？</li>
+<li>採用コスト０円のハローワークの活用法。</li>
+<li>自社でもできる優秀な社員との出会い方。</li>
+<li>求職者の目を引く上手な求人票の書き方。</li>
+ 
+<li>求人を増やす職場環境構築のやり方。</li>
+</ul>
+<h3>入社後のミスマッチや労務トラブルを
+防止する採用管理とは。</h3>
+<ul>
+<li>優秀な社員を見分ける面接時の質問</li>
+<li>入社前に提出をお願いすべき書面一覧。</li>
+<li>健康状態は面接で確認して良いのか？</li>
+<li>面接から本採用までのルール作りが大事。</li>
+ 
+<li>本採用は難しい、と思ったらまずやることは？</li>
+</ul></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0614.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">矢島 秀悟<small>（やじま ひでのり）</small></div><div class="lc-k kp">全国経友会 <wbr>社会保険労務士</div><div class="lc-p"><p>2,000社以上のあらゆる業種の中小企業様に対して労務トラブル防止策をご提案してきた約15名の社労士チームのトップ。<br>
+保険会社出身の経験も活かし、中小企業経営者が抱えるリスク全般に精通。様々な角度から労務リスクを分析し、その解決策の提案を得意とする。全国経友会（全国中小企業経友会事業協同組合）社会保険労務士。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月5日（金）16:00〜17:30<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営者様 限定</dd>
+          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5638</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5646" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/9<small>（火）</small></span></div><div class="rtm">14:00〜15:30</div></div>
+  <div class="face"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
+    <div class="catch kp">税理士が<wbr>実演！</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/EqEPxeTsRK3vXKD3oEHpF2?pr=Mailmag" target="_blank" rel="noopener">経理も、<wbr>財務戦略も、<wbr>AIで<wbr>自動化。</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/EqEPxeTsRK3vXKD3oEHpF2?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>
+Alは「質問に答える」だけのツールから、実際にパソコンを操作して業務を実行する存在へ進化しています。<br>
+本セミナーでは、<strong>経理の自動化と財務戦略の自動化</strong>の2つを、見本の会社のデータを使って税理士が実演します。<br>
+最後に決めるのは社長様です。その判断の材料が、早く、そろって手元に届くようになります。<br>
+</p>
+<hr>
+<h3>講演内容</h3>
+<ul>
+<li>経理の自動化 一 請求書から試算表まで、毎月の作業をAlが下準備</li>
+<li>これまで1か月ほどかかっていた試算表を、Alならすぐに作成</li>
+<li>金利の上昇や値上げ・採用・設備投資で、利益と資金がどう変わるかを試算</li>
+<li>資金繰り表をAlが作成し、この先3〜6か月の資金の動きを予測</li>
+<li>数字の裏付けのある事業計画書を作成し、銀行との交渉材料に</li>
+<li>借入を一覧にし、更新・借換の時期に2か月前から備える</li>
+</ul>
+<h3>こんな方におすすめ</h3>
+<ul>
+<li>変動金利の借入が多く、この先の金利が気になっている</li>
+<li>値上げや設備投資などの大きな判断を、相談相手がいないままお一人で下している</li>
+<li>銀行から見直しを提案されたとき、数字で根拠を示して話したい</li>
+</ul>
+<h3>お持ち婦りいただくもの</h3>
+<ul>
+<li>金利が上がったとき、貴社の利益と資金に何が起きるかの見通し</li>
+<li>銀行が重視する点と、交渉の前に揃えておく資料（事業計画書など）</li>
+<li>経理と財務戦略の自動化を始める、最初の3か月の進め方</li>
+</ul>
+<p>
+※会計ソフトの種類は問いません(freee・マネーフォワード・弥生・勘定奉行ほか）。<br>
+財務やITの専門知識は必要ありません。
+</p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k kp">税理士法人ベリーベスト <wbr>税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月9日（火）14:00〜15:30<span class="gnote">受付 13:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営・幹部役員様 限定（1社2名様まで）</dd>
+          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5646</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5752" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/15<small>（月）</small></span></div><div class="rtm">16:00〜17:10</div></div>
+  <div class="face"><img src="img/kou_0459.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
+    <div class="catch kp">〜実被害対応の<wbr>最前線に<wbr>立つ<wbr>専門家が<wbr>語る、<wbr>経営者がいま<wbr>押さえるべき<wbr>備え<wbr>〜</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/hXWur8HxrJ65swLf6WmYDq?pr=Mailmag" target="_blank" rel="noopener">中小企業のための<wbr>サイバーセキュリティ対策の<wbr>新常識</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0459.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">那須 慎二</span><span class="kata">株式会社CISO <wbr>代表取締役</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/hXWur8HxrJ65swLf6WmYDq?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>サイバー攻撃はいま、AIの悪用により高速化・巧妙化が進み、企業規模を問わず被害が広がっています。取引先からのセキュリティ要求の高まりやサプライチェーン全体での対策強化の流れもあり、中小企業にとって「自社には関係ない」では済まされないテーマとなりました。</p><p>
+本セミナーでは、中小企業のサイバー被害対応の最前線に立ち、東洋経済新報社より『中堅・中小企業のためのサイバーセキュリティ対策の新常識』を出版された株式会社CISO 那須慎二氏を講師に迎え、実際の被害の現場で何が起きているのか、経営者がいま何をすべきかを、実例に基づいてお話しいただきます。<br>
+</p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0459.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">那須 慎二<small>（なす しんじ）</small></div><div class="lc-k kp">株式会社CISO <wbr>代表取締役</div><div class="lc-p"><p>国内大手情報機器メーカーにてインフラ系SE経験後、国内大手経営コンサルティングファームにて中堅・中小企業を対象とした経営コンサルティング、サイバーセキュリティ体制構築コンサルティングを行う。2018年7月に株式会社CISO 代表取締役に就任。人の心根を良くすることで「セキュリティ」のことを考える必要のない世界の実現を目指し、長年の知見に基づく独自のセキュリティコンサルティングおよびサービス（特許取得 特許第7360101号）等を提供している。業界団体、公的団体、大手通信メーカー、大手保険会社、金融（銀行・信金）、DX関連など業界問わず幅広く講演・執筆多数。近著に「知識ゼロでもだいじょうぶ withコロナ時代のためのセキュリティの新常識（ソシム）」「中堅・中小企業のための サイバーセキュリティ対策の新常識: 経営者が知っておくべき最新知識（東洋経済新報社）」がある。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月15日（月）16:00〜17:10<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営・幹部役員様 限定</dd>
+          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5752</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5684" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/15<small>（月）</small></span></div><div class="rtm">16:00〜17:30</div></div>
+  <div class="face"><img src="img/kou_0666.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
+    <div class="catch kp">〜価格を<wbr>上げても<wbr>選ばれる、<wbr>老舗ブランドの<wbr>磨き<wbr>方〜</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/PNdZ4PFPYWdVu6uLnacdtL?pr=Mailmag" target="_blank" rel="noopener">日本最古の<wbr>靴クリームブランド <wbr>5代目の<wbr>「不易流行」<wbr>経営</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0666.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">谷口 弘武</span><span class="kata">株式会社谷口化学工業所 <wbr>代表取締役社長／<wbr>ライオン靴クリーム本舗 <wbr>五代目</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/PNdZ4PFPYWdVu6uLnacdtL?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>　明治43年創業の株式会社谷口化学工業所は、日本最古の靴クリームブランド「ライオン靴クリーム本舗」を手がける会社です。約70℃のクリームを職人が3回に分けて瓶に注ぐ手作業を、今も守り続けています。IT企業の営業職から2017年に家業へ入った谷口弘武氏が感じたのは、時代が止まっているという危機感でした。革靴を履く人が減るなか品揃えは何年も同じままで、新しい提案にもベテランは首を縦に振りません。そこで谷口氏は、できることから一つずつ手を打ってきました。<br>
+　本セミナーでは、守るものと変えるものを見極めてきた道のりを語っていただきます。
+</p>
+<hr>
+<h3>講演内容</h3>
+<p><strong>【１】IT企業の営業職から家業へ ― 入社当時の社風と変えていくまでの道のり<br>
+【２】「自社は何をつくれる会社か」を分解して生まれたDIY塗料「クロマニョンペイント」<br>
+【３】売掛台帳の自動化から始めた、人数減でも行える改革<br>
+【４】縮む市場で利益率を高め、評価制度と賃上げで社員に報いる経営<br>
+【５】デザイナーとの協業とパッケージ刷新 ―「扱いたい」という店が増えた伝え方<br>
+【６】海外展示会への出展から、アジア／欧州市場の開拓へ</strong></p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0666.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">谷口 弘武<small>（たにぐち ひろむ）</small></div><div class="lc-k kp">株式会社谷口化学工業所 <wbr>代表取締役社長／<wbr>ライオン靴クリーム本舗 <wbr>五代目</div><div class="lc-p"><p>1910年創業、日本最古の靴クリームブランド「ライオン靴クリーム本舗」の五代目。<br>
+家業である株式会社谷口化学工業所の代表取締役社長に就任し、長年続く老舗企業の経営改革に着手。<br>
+縮小する国内市場や経営環境の変化に向き合いながら、組織改革、商品開発、ブランドの再構築を推進する。<br>
+伝統的な製法や職人の技術を守りつつ、新たな価値の創造に挑戦。近年は海外展示会への出展やアジア・欧州市場の開拓にも注力している。<br>
+「伝統を守るために、変革する」を信念に、次の100年へ向けた老舗メーカーの新たな可能性を追求している。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月15日（月）16:00〜17:30<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F セミナールーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営者様 限定</dd>
+          <dt>定員</dt><dd>40名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5684</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5641" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/17<small>（水）</small></span></div><div class="rtm">16:00〜17:10</div></div>
+  <div class="face"><img src="img/kou_0493.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
+    <div class="catch kp">～任せる<wbr>仕事と、<wbr>決める<wbr>仕事を、<wbr>分ける<wbr>～</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/G3wrfTrmkUysMdi3aVLHLn?pr=Mailmag" target="_blank" rel="noopener">AIで<wbr>労務の<wbr>事務をなくし、<wbr>人と<wbr>組織の<wbr>土台をつくる<wbr>仕事に<wbr>集中する</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0493.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">日浅 勝和</span><span class="kata">全国経友会 <wbr>特定社会保険労務士</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/G3wrfTrmkUysMdi3aVLHLn?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>社長や人事担当者が抱えている日々の人事労務事務は、いまはAIに任せられます。空いた時間を、就業規則・労務リスク・採用といった、会社が決める仕事に使う。社労士が、実際の画面と動画で実演します。</p><hr><h3>講座内容</h3><h3>第1段階「日々の事務」　管理・数理処理の労務事務を、AIに任せる</h3><ul><li><strong>有給休暇の管理</strong>：年5日の取得義務の未達者を、台帳からAIが一覧化</li><li><strong>有期社員の契約管理</strong>：契約書を読み込ませ、更新期限・雇止め予告・無期転換の時期を台帳化</li><li><strong>入退社の書類・36協定</strong>：約400種の社労士監修書式と、36協定の届出書をシステムで出力</li></ul><h3>第2段階「会社の制度（規程）」　就業規則を、社労士監修のシステムで診断する</h3><ul><li><strong>しっかりした就業規則がない会社の実態</strong>：約8割が大企業向けひな形のまま放置、法改正は毎年</li><li><strong>就業規則の診断</strong>：105問・8分野で点数化し、法改正未対応・会社を守れない条文を一覧化</li><li><strong>診断のあと</strong>：システムが点検、社労士が方向性を示し、会社が決める</li></ul><h3>第3段階「法的リスクの確認・対応」　労働時間のリスクを、システムで点検する</h3><ul><li><strong>残業の上限規制</strong>：月45時間・年360時間、特別条項の上限。超えそうな社員を一覧化</li><li><strong>勤怠の「把握」と「管理」</strong>：記録を残すだけでなく、毎月読んで手を打つ</li><li><strong>労務管理システムの初期設定</strong>：規程・契約書をAIが読み取り、社労士が点検して設定に反映</li></ul><h3>第4段階「採用」　募集の判断を、社労士監修のシステムの根拠で支える</h3><ul><li><strong>相場の分析</strong>：約1,288万件の求人データで、同職種・同地域と比べた給与・休日・残業時間の位置</li><li><strong>求人票の添削</strong>：検索に出ない設定ミスと、求職者が求める表現への書き換え</li></ul></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0493.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">日浅 勝和<small>（ひあさ まさかず）</small></div><div class="lc-k kp">全国経友会 <wbr>特定社会保険労務士</div><div class="lc-p"><p>「労務リスクから会社を守る」ことを使命として、中小企業経営者が抱える労務問題に対して法律目線だけに寄らない経営感覚を重視した提案に定評を得ている。経営者の味方である社労士を心掛けており、日々の労務相談に対して経営者に寄り添った提案を実施。全国経友会（全国中小企業経友会事業協同組合）特定社会保険労務士。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月17日（水）16:00〜17:10<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F 会議室<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営者様限定</dd>
+          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5641</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5712" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/18<small>（木）</small></span></div><div class="rtm">16:00〜17:30</div></div>
+  <div class="face"><img src="img/kou_0673.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
+    <div class="catch kp">〜問題は<wbr>「使うかどうか」ではない。<wbr>差がつく<wbr>本当の<wbr>理由〜</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/j2eXkuUwdxettt9FTgVyPo?pr=Mailmag" target="_blank" rel="noopener">データで<wbr>読む <wbr>AI時代の<wbr>仕事と<wbr>日本経済のこれから</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0673.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">宮本 弘曉</span><span class="kata">一橋大学経済研究所 <wbr>教授</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/j2eXkuUwdxettt9FTgVyPo?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>　「AIに仕事を奪われるのではないか」「人手不足はAIで補えるのか」――経営の現場でよく聞かれる声です。ところが最新の研究からは、AIの成果を左右するのは導入の有無よりも、仕事の進め方や人の配置の見直しだという姿が見えてきます。<br>
+　宮本弘曉氏は、国際通貨基金（IMF）のエコノミストを経て一橋大学経済研究所の教授として労働経済学を研究し、近著『AI大格差』でAIと仕事の未来を読み解いています。本セミナーでは、AIで仕事や雇用がどう変わるのか、そして日本がこれから向き合う課題をお話しいただきます。
+</p>
+<hr>
+<h3>講演内容</h3>
+<p><strong>【１】技術革新は雇用を減らしてきたのか――歴史と実証研究が示すこと<br>
+【２】AIで一つひとつの作業が速くなっても、会社全体では効果が出にくい理由<br>
+【３】経験の浅い社員ほどAIの効果が大きい――若手の採用と育成はどう変わるか<br>
+【４】雇用状態が毎月変わる人は米国6.5％、日本3.4％――動きにくい労働市場と日本経済の課題<br>
+【５】中小企業がAIを前提に、仕事と人材育成を見直すために必要なこと</strong></p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0673.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">宮本 弘曉<small>（みやもと ひろあき）</small></div><div class="lc-k kp">一橋大学経済研究所 <wbr>教授</div><div class="lc-p"><p>2000年、慶應義塾大学経済学部卒業。2009年、米国ウィスコンシン大学マディソン校にてPh.D.（経済学）を取得。国際大学学長特別補佐・教授、東京大学公共政策大学院特任准教授、国際通貨基金（IMF）エコノミスト、東京都立大学経済経営学部教授などを歴任し、2024年より一橋大学経済研究所教授。また、2024年4月から2026年3月まで、財務省財務総合政策研究所において総括主任研究官（チーフエコノミスト）を務めた。アカデミアと政策の現場を行き来しながら、国際学術誌に多数の論文を発表するとともに、政策提言や一般向けの解説にも積極的に取り組んでいる。2024年にはG7のAIハイレベル専門家会合に日本代表として参加し、AIと経済・雇用の関係について国際的な議論に参画した。専門は労働経済学、マクロ経済学、日本経済論。著書に『私たちの日本経済』（有斐閣）、『AI大格差』（日本評論社）などがある。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月18日（木）16:00〜17:30<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F セミナールーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営者様 限定</dd>
+          <dt>定員</dt><dd>40名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5712</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5605" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/19<small>（金）</small></span></div><div class="rtm">13:30〜15:00</div></div>
+  <div class="face"><img src="img/kou_0647.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（銀座）</span></div>
+    <div class="catch kp">前LINEヤフー代表 <wbr>川邊健太郎氏特別講演</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/Zk85FfrjDwqeA9bMbVddir?pr=Mailmag" target="_blank" rel="noopener">『3兆円企業』と<wbr>『1人+AI企業』<wbr>両方を<wbr>経営して<wbr>見えた<wbr>会社の<wbr>未来</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0647.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">川邊 健太郎</span><span class="kata">前LINEヤフー代表取締役会長／<wbr>AIソロプレナー</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/Zk85FfrjDwqeA9bMbVddir?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>
+検索やメッセージアプリなど国内最大級のインターネットサービスを手がけるLINEヤフー株式会社。従業員約3万人を擁するこの企業で代表取締役会長を務めたのが川邊健太郎氏です。<br>
+その氏が2026年6月に任期満了で退任した後に選んだのは、社員を一人も雇わず、AIを相棒に事業を営む「AIソロプレナー」としての起業でした。「リスキリングよりもアンラーニングを優先し、転生したぐらいの感覚でイチから」と語る川邊氏に、巨大組織と一人＋AIの両方を経営したからこそ見える、これからの会社のかたちを語っていただきます。
+</p>
+<hr>
+<h3>■講演内容</h3>
+<p><strong>【1】「人を増やして伸ばす経営」と「増やさずに伸ばす経営」の違い<br>
+【2】なぜ退任後に「従業員ゼロ」での起業を選んだのか<br>
+【3】経理・法務・開発・市場調査を任せる「AIエージェント」の組み方<br>
+【4】AIが人の仕事を担うとき、採用と組織はどう変わるのか<br>
+【5】中小企業が「1人＋AI」の生産性を自社に取り込むために必要なこと<br></strong></p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0647.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">川邊 健太郎<small>（かわべ けんたろう）</small></div><div class="lc-k kp">前LINEヤフー代表取締役会長／<wbr>AIソロプレナー</div><div class="lc-p"><p>1974年生まれ。青山学院大学法学部在学中の1995年に電脳隊を設立し、学生起業家として日本のインターネット黎明期を駆け抜ける。2000年に電脳隊、P.I.M、 Yahoo! JAPANとの合併に伴いヤフー株式会社に入社し、Yahoo!モバイル・Yahoo!ニュース・GYAOなど数々の主力サービスを牽引。2018年に代表取締役社長 CEOに就任し、2023年よりLINEヤフー株式会社 代表取締役会長を務める。会長時代には政府の総理直轄の「新しい資本主義実現会議」や「規制改革会議」の委員なども務め、日本全体の成長戦略にも参与した。</p><p>経営者としての顔のほか、猟師・漁師としても活動する異色の実業家。「おもろい事をオモロイ仲間と」、「思い出ドリブン」をモットーに、テクノロジーと自然の両軸で「ウェルビーイングに生きること」を追求する。2026年6月のLINEヤフー代表取締役退任後は、AIソロプレナーとして「AIとの起業」を予定している。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月19日（金）13:30〜15:00<span class="gnote">受付 13:00〜</span></dd>
+          <dt>会場</dt><dd><span class="vdiff kp">※通常の<wbr>セミナーとは<wbr>会場・<wbr>開催時間が<wbr>異なりますので、<wbr>ご注意ください。</span><b>銀座フェニックスプラザ</b><span class="gnote">東京都中央区銀座3-9-11</span><span class="gnote">地下鉄各線「銀座駅」A12出口徒歩2分</span></dd>
+          <dt>対象</dt><dd>経営者様 限定</dd>
+          <dt>定員</dt><dd>200名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5605</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5750" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/19<small>（金）</small></span></div><div class="rtm">16:00〜17:00</div></div>
+  <div class="face"><img src="img/kou_0519.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
+    <div class="catch kp">社労士が<wbr>実演！ <wbr>競合分析から<wbr>求人票・<wbr>自社採用サイト・<wbr>スカウト・<wbr>書類選考・<wbr>面接まで</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/o5cTpcEfwV9d7MyMGuNBfY?pr=Mailmag" target="_blank" rel="noopener">AIで、<wbr>採用はここまで<wbr>変わる</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0519.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">福島 正晃</span><span class="kata">保険サービスシステムHD株式会社／<wbr>保険サービスシステム社会保険労務士法人 <wbr>社会保険労務士</span></div></div><div class="lect"><img class="lim" src="img/kou_0675.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">鳥家 圭祐</span><span class="kata">採用支援コンサルタント</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/o5cTpcEfwV9d7MyMGuNBfY?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><h3>求人を出しても、応募が来ない。日々の労務管理に追われ、採用が後回しになっていませんか</h3><p>専任の担当がいなくても、AIで人事労務の事務を減らし、その時間を採用力の強化に充てられます。社会保険労務士が、実演を交えてご説明します。</p><hr><h3>講座内容</h3><h3>採用成功に向けたAI活用</h3><ul><li><strong>AI競合分析のすすめ　膨大な求人データで他社と比べる</strong>：他社の労働条件の相場を知らないと、採用では勝てない。給与・休日・手当の順位を見える化</li><li><strong>若い世代は、AIに聞いて会社を選ぶ</strong>：これからは、AIの答えに貴社が出てくることが大切（LLMO対策）</li><li><strong>見つかって、読まれる求人票に</strong>：求人票は見られないと意味がない。検索に出る設定と、応募したくなる文章をAIで点検・添削</li><li><strong>無料の求人媒体を、AIで使いこなす</strong>：ハローワーク・Indeed・engage など、媒体に合わせてAIが原稿を書き分ける</li><li><strong>AIで、自社採用サイトがつくれる</strong>：会社案内や写真を読み込ませるだけで、たたき台ができる</li><li><strong>一人ひとりに合わせたスカウトをAIで</strong>：候補者の経歴に合わせた文面を、AIが1通ずつ書く</li><li><strong>書類選考と面接を、AIで仕組みに</strong>：評価の基準、面接の質問と評価シートをAIでつくる</li><li><strong>条件の食い違いに注意。AIで点検</strong>：求人票と就業規則・賃金規程のずれは、入社後のトラブルのもと</li></ul><h3>日々の事務を、AIで減らす（ジョブカンを例に実演します）</h3><ul><li><strong>勤怠・給与ソフトの初期設定を、AIで</strong>：就業規則を読み込ませて設定。設定項目を一つずつ入れる手間がいらない</li><li><strong>勤怠・給与等の毎月の事務を自動化</strong>：締めのたびに何日もかかっていた作業を、短い時間で終えられる（例：3日→30分）</li><li><strong>設定の記録・マニュアル化等で、事務の属人化を防ぐ</strong>：担当者が替わっても、同じように回せる。引き継ぎや問い合わせの手間が減る</li></ul><p><strong>こんな経営者の方に</strong></p><ul><li>応募が来ても、合う人がいない</li><li>給与や手当が、同業より高いか低いか分からない</li><li>採用の担当を置く余裕がない</li><li>勤怠・給与ソフトの導入や設定に、迷っている</li></ul></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0519.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">福島 正晃<small>（ふくしま まさあき）</small></div><div class="lc-k kp">保険サービスシステムHD株式会社／<wbr>保険サービスシステム社会保険労務士法人 <wbr>社会保険労務士</div><div class="lc-p"><p>採用支援特化型社労士。<br>
+中小企業向けの採用支援を得意としており、社労士としての視点を踏まえた効果的なアプローチが好評を得ている。<br>
+また年間延べ200社以上の人事・労務に関する相談に対応し、経営課題解決のためのアドバイスを行っている。</p></div></div></div><div class="lc"><img src="img/kou_0675.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">鳥家 圭祐<small>（とや けいすけ）</small></div><div class="lc-k kp">採用支援コンサルタント</div><div class="lc-p"><p>前職の労働局で7年間、企業側と求職者側の両方の窓口を経験し、年間延べ1,000人の採用支援に携わる。求職者の目線で「選ばれる求人票」をつくる助言を得意とし、中小企業の魅力を引き出して応募につなげる採用支援に定評がある。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月19日（金）16:00〜17:00<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営者様限定</dd>
+          <dt>定員</dt><dd>15名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5750</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5689" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/24<small>（水）</small></span></div><div class="rtm">14:00〜15:30</div></div>
+  <div class="face"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
+    <div class="catch kp">税理士が<wbr>実演！</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/EqEPxeTsRK3vXKD3oEHpF2?pr=Mailmag" target="_blank" rel="noopener">経理も、<wbr>財務戦略も、<wbr>AIで<wbr>自動化。</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/EqEPxeTsRK3vXKD3oEHpF2?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>
+Alは「質問に答える」だけのツールから、実際にパソコンを操作して業務を実行する存在へ進化しています。<br>
+本セミナーでは、<strong>経理の自動化と財務戦略の自動化</strong>の2つを、見本の会社のデータを使って税理士が実演します。<br>
+最後に決めるのは社長様です。その判断の材料が、早く、そろって手元に届くようになります。<br>
+</p>
+<hr>
+<h3>講演内容</h3>
+<ul>
+<li>経理の自動化 一 請求書から試算表まで、毎月の作業をAlが下準備</li>
+<li>これまで1か月ほどかかっていた試算表を、Alならすぐに作成</li>
+<li>金利の上昇や値上げ・採用・設備投資で、利益と資金がどう変わるかを試算</li>
+<li>資金繰り表をAlが作成し、この先3〜6か月の資金の動きを予測</li>
+<li>数字の裏付けのある事業計画書を作成し、銀行との交渉材料に</li>
+<li>借入を一覧にし、更新・借換の時期に2か月前から備える</li>
+</ul>
+<h3>こんな方におすすめ</h3>
+<ul>
+<li>変動金利の借入が多く、この先の金利が気になっている</li>
+<li>値上げや設備投資などの大きな判断を、相談相手がいないままお一人で下している</li>
+<li>銀行から見直しを提案されたとき、数字で根拠を示して話したい</li>
+</ul>
+<h3>お持ち婦りいただくもの</h3>
+<ul>
+<li>金利が上がったとき、貴社の利益と資金に何が起きるかの見通し</li>
+<li>銀行が重視する点と、交渉の前に揃えておく資料（事業計画書など）</li>
+<li>経理と財務戦略の自動化を始める、最初の3か月の進め方</li>
+</ul>
+<p>
+※会計ソフトの種類は問いません(freee・マネーフォワード・弥生・勘定奉行ほか）。<br>
+財務やITの専門知識は必要ありません。
+</p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k kp">税理士法人ベリーベスト <wbr>税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月24日（水）14:00〜15:30<span class="gnote">受付 13:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営・幹部役員様 限定（1社2名様まで）</dd>
+          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5689</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
+<div class="card" id="no5654" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/26<small>（金）</small></span></div><div class="rtm">16:00〜17:30</div></div>
+  <div class="face"><img src="img/kou_0284.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
+    <div class="catch kp">社労士が<wbr>解説。<wbr>AIを<wbr>活用して、<wbr>効率的に！</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/t9Cnr9s9BHwVhAwy8F3xf5?pr=Mailmag" target="_blank" rel="noopener">自社に<wbr>マッチする<wbr>助成金の<wbr>見つけ<wbr>方</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0284.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">久保田 俊史</span><span class="kata">全国経友会 <wbr>特定社会保険労務士</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/t9Cnr9s9BHwVhAwy8F3xf5?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><h3>使える助成金・税制、見落としていませんか？</h3><p>助成金はたとえ支給要件を満たしていても、自ら見つけて申請しない限りはもらえません。ですが最新の情報を自社で集め続けるのは困難です。AIで自社にマッチする助成金を探す方法をご案内します。</p><h3>講座内容</h3><ol><li><strong>使える助成金をAIで洗い出す</strong>：社員構成と今後の予定から、使える可能性のある制度を一覧に</li><li><strong>税制優遇も同時に確認する</strong>：設備投資の予定から、即時償却・税額控除が使えるかを確認</li><li><strong>何をいつまでにやるかを管理する</strong>：規程の改定から申請までを年間スケジュールに。期限前にAIがお知らせ</li><li><strong>採用に効く厚労省の認定を狙う</strong>：えるぼし・くるみん・ユースエール ― 求人票・HPに認定マークを載せ、応募を増やす</li><li><strong>申請の前に、労務の法令順守を点検</strong>：就業規則・労働時間の管理・未払い残業代 ― 違反があると不支給にも</li></ol><p><strong>ご参加の方 限定特典</strong>：セミナー後に御社の状況をお伺いし、使える可能性のある制度と申請までにやることを、無料で一覧にしてお返しします。<br>※お預かりした資料は、この確認の目的にのみ使用します。</p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0284.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">久保田 俊史<small>（くぼた としふみ）</small></div><div class="lc-k kp">全国経友会 <wbr>特定社会保険労務士</div><div class="lc-p"><p>銀行、会計事務所勤務を経て、中小企業経営者のための労務コンサルタントに。前職の経験も活かし、労務に留まらない幅広い分野・角度からの提案に定評がある。労務管理に関連する資格を多数保有すると同時に法改正の情報収集を得意としている。</p><p>特定社会保険労務士／CFP・FP技能士1級／第1種メンタルヘルスマネジメント／ハラスメント防止コンサルタント／第1種衛生管理者／DCプランナー1級／年金アドバイザー2級有資格者<br>
+全国経友会（全国中小企業経友会事業協同組合）特定社会保険労務士。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月26日（金）16:00〜17:30<span class="gnote">受付 15:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>経営者様限定（社長またはNo.2の方）</dd>
+          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5654</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div></section>
+  <div class="apply"><b>お申し込みについて</b>　各セミナーの<wbr>「このセミナーに申し込む」<wbr>ボタンから、<wbr>くわしい<wbr>ご案内と<wbr>お申し込みの<wbr>ページへ<wbr>お進みください。<wbr>お席に<wbr>限りがございますので、<wbr>お早めに<wbr>お申し込みください。</div>
+</main>
+<footer class="sf">
+  <div class="gut">
+    <p class="sf-name">全国経友会<span>（全国中小企業経友会事業協同組合）</span></p>
+    <address>〒100-0006　東京都千代田区有楽町1－2－2　<span class="nw">東宝日比谷ビル 17F</span><br><b>セミナー専用ダイヤル</b>　<span class="sf-tel">0120-88-7000</span><span class="nw">（平日9時～18時）</span></address>
+    <p class="sf-note">※講演内容は<wbr>変更となる<wbr>場合があります。<wbr>あらかじめ<wbr>ご了承ください。<br>※ご参加資格の<wbr>属性以外の<wbr>方や、<wbr>講座の<wbr>内容に<wbr>競合すると<wbr>考えられる<wbr>サービスを<wbr>提供する<wbr>立場の<wbr>方、<wbr>その<wbr>他、<wbr>主催者が<wbr>不適切であると<wbr>判断した<wbr>場合、<wbr>受講を<wbr>お断りさせていただく<wbr>場合があります。</p>
+  </div>
+  <div class="gut sf-copy">Copyright © Zenkoku KEIYUKAI Cooperative 全国中小企業経友会事業協同組合 All Rights Reserved.</div>
+</footer>
+<script>
+// ダミーの申し込みボタン：どこへも飛ばず、ボタンの下に「準備中」と出すだけ
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('a.abtn.dummy');
+  if (!b) return;
+  e.preventDefault();
+  var n = b.parentNode.querySelector('.anote');
+  if (n) n.hidden = false;
+});
+</script>
+</body>
+</html>

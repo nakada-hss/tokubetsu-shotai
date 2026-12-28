@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
 <style>
-/* 全国経友会のセミナーサイト（一覧・講座ページ）の書体と色にそろえる。サイトに合わせて明るい1つの見た目。 */
+
 :root {
   --text: #1e293b; --navy: #1e3a8a; --blue: #0284c7; --gray: #475569; --line: #e2e8f0; --line2: #cbd5e1;
   --bg: #ffffff; --bg2: #f1f5f9; --bg3: #f8fafc; --kaikei: #b59b5c; --red: #c0504d;
@@ -31,7 +31,7 @@ a { color: var(--blue); }
 .banner { background: var(--bg3); border-bottom: 1px solid var(--line); }
 .banner img { display: block; width: 100%; max-width: 1120px; height: auto; margin: 0 auto; aspect-ratio: 1538 / 513; }
 .wrap { max-width: 880px; margin: 0 auto; padding-block: 24px 60px; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
-/* 冒頭の案内：中央ぞろえ。会計の金の淡い地に、上下の金の二重線。サイトの色と書体のまま、飾りは線と ◇◆◇ だけ */
+
 .hero { text-align: center; background: var(--kpale); border-top: 4px double var(--kaikei); border-bottom: 4px double var(--kaikei);
   padding: 28px 20px 26px; margin: 4px 0 26px; }
 .kbd { display: inline-block; font-size: 12px; font-weight: 700; color: #fff; background: var(--kaikei); border-radius: 4px; padding: 0 10px; letter-spacing: .08em; }
@@ -41,7 +41,7 @@ h1 { font-size: 30px; font-weight: 700; line-height: 1.4; color: var(--navy); le
 .orn { font-size: 11px; color: var(--kaikei); letter-spacing: .3em; margin: 8px 0 0; }
 .orn b { color: var(--red); font-weight: 400; }
 .lead { font-size: 15.5px; line-height: 1.95; margin: 14px auto 0; max-width: 36em; }
-/* あいさつ文の差出人（組合・会社の名前）：中央、紺の太字、下に金の短い線（12/03 線を名前の上から下へ移した） */
+
 .from { font-size: 15px; font-weight: 700; color: var(--navy); line-height: 1.75; letter-spacing: .06em; margin: 14px auto 0; }
 .from::after { content: ""; display: block; width: 44px; height: 1px; background: var(--kaikei); margin: 12px auto 0; }
 .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 22px auto 0; max-width: 760px; }
@@ -78,13 +78,13 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
 .lect + .lect { margin-top: 0; }
 .lect .kata { font-size: 13px; font-weight: 400; color: var(--gray); margin-left: .9em; }
 .lim { display: none; }
-/* 言葉のまとまりでだけ改行する（<wbr> の所と空白で折る。収まらないときだけ途中で折る） */
+
 .kp, .lect, .hero, .kari, .sf, .apply { word-break: keep-all; overflow-wrap: anywhere; }
 .nw { white-space: nowrap; }
 .meta { display: grid; grid-template-columns: max-content 1fr; gap: 5px 10px; margin: 10px 0 0; font-size: 14px; align-items: start; }
 .meta dt { line-height: 1.5; padding-top: 1px; } .meta dd { margin: 0; }
 .fee { font-weight: 700; color: var(--red); }
-/* 申し込みボタン（講座ごと。リンク先があればそこへ。無ければダミー：押すと「準備中」と出るだけ） */
+
 .act { margin-top: 12px; }
 .abtn { display: inline-block; background: #c62828; color: #fff; font-size: 15px; font-weight: 700; letter-spacing: .06em; text-decoration: none;
   border-radius: 4px; padding: 10px 28px; box-shadow: 0 1px 0 rgba(0,0,0,.12); }
@@ -117,7 +117,7 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
 .gaiyo dt, .gaiyo dd { border-bottom: 1px solid var(--line); padding: 9px 10px; margin: 0; line-height: 1.75; }
 .gaiyo dt { background: var(--bg3); color: var(--gray); }
 .gnote { display: block; font-size: 13.5px; color: var(--gray); }
-.vdiff { display: block; color: var(--red); margin-bottom: 2px; }   /* 赤のまま、太字にはしない（12/03） */
+.vdiff { display: block; color: var(--red); margin-bottom: 2px; }   
 .apply { font-size: 14px; border: 1px dashed var(--line2); border-radius: 4px; padding: 14px; margin-top: 26px; background: var(--bg3); }
 .apply b { color: var(--navy); }
 .sf { background: var(--bg2); border-top: 1px solid var(--line); }
@@ -136,7 +136,7 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .facts dd { font-size: 14.5px; }
   .wrap { padding-block: 14px 40px; }
-  /* スマホ：講座の枠は1列。日付・時間を上の1行に、講師は1人ずつ小さい写真＋名前・肩書 */
+  
   .card { display: block; padding: 12px 14px 14px 13px; }
   .rail.rl2 { width: auto; display: flex; align-items: baseline; gap: 12px; border-right: 0; padding: 0 0 8px; margin-bottom: 10px; border-bottom: 1px solid var(--line); }
   .rl2 .rdl span { font-size: 17px; }
@@ -148,7 +148,7 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
   .lim { display: block; width: 44px; height: auto; flex: none; border-radius: 2px; }
   .lt { min-width: 0; }
   .lect .kata { display: block; margin-left: 0; font-size: 12.5px; line-height: 1.5; }
-  /* 開いた説明（講演内容・講師紹介）は枠の横幅いっぱいに。講師の写真は左に置いて、文は写真の下まで回り込む */
+  
   .lc { display: block; }
   .lc::after { content: ""; display: block; clear: both; }
   .lc img { float: left; width: 72px; margin: 4px 12px 6px 0; }
@@ -162,162 +162,33 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
 </style>
 </head>
 <body>
-<div class="kari"><b>仮サイト</b>社内確認用・<wbr>お正月限定の<wbr>ご案内（申込方法・<wbr>公開の<wbr>形は<wbr>準備中）</div>
 <div class="banner"><img src="img/banner01.jpg" alt="謹賀新年　夜明けの富士山と梅" width="1538" height="513"></div>
 <main class="wrap">
   <div class="hero">
-    <!-- 12/03：バナーのすぐ下の「会計セミナー」の札は外し、見出しを「会計事務所のためのセミナー特別ご招待」に。
-         あいさつ文の下に、弊社のセミナーと分かるよう組合と会社の名前を入れる（仲田さんの指示） -->
-    <div class="catch">お正月限定のご案内</div>
+        <div class="catch">お正月限定のご案内</div>
     <h1>会計事務所のための<wbr>セミナー特別ご招待</h1>
     <div class="orn">◇<b>◆</b>◇</div>
-    <p class="lead">旧年中は<wbr>格別の<wbr>ご愛顧を<wbr>賜り、<wbr>厚く<wbr>御礼申し上げます。<br>日頃の<wbr>感謝を<wbr>込めて、<wbr>2027年1月から<wbr>開催する<br class="pcbr">会計事務所向け<wbr>セミナーに、<wbr>特別に<wbr>ご招待いたします。</p>
+    <p class="lead">旧年中は<wbr>格別の<wbr>ご愛顧を<wbr>賜り、<wbr>厚く<wbr>御礼申し上げます。<br>日頃の<wbr>感謝を<wbr>込めて、<wbr>2027年1月20日から<wbr>開催する<br class="pcbr">会計事務所向け<wbr>セミナーに、<wbr>特別に<wbr>ご招待いたします。</p>
     <p class="from"><span class="nw">全国中小企業経友会事業協同組合</span><br><span class="nw">保険サービスシステムＨＤ株式会社</span></p>
     <dl class="facts">
       <div><dt>開催</dt><dd>2027年1月〜2月<small>11講座</small></dd></div>
-      <div><dt>会場</dt><dd>東宝日比谷ビル17F<small>東京（有楽町／日比谷）<br>※⁠一部会場が<wbr>異なります</small></dd></div>
+      <div><dt>会場</dt><dd>東宝日比谷ビル17F<small>東京（有楽町／日比谷）<br>※一部、別会場・<wbr>ライブ配信</small></dd></div>
       <div><dt>対象</dt><dd>会計事務所<small>所長・所員の皆様</small></dd></div>
       <div class="feeb"><dt>受講料</dt><dd>特別ご招待</dd></div>
     </dl>
   </div>
-  <nav class="mnav" aria-label="開催月"><a href="#m1">1月<span class="n">6</span></a><a href="#m2">2月<span class="n">5</span></a></nav>
-  <section id="m1"><h2 class="mh">2027年1月<span class="mn">6件</span></h2>
-<div class="card" id="no5622" style="--k:#b59b5c">
-  <div class="rail rl2"><div class="rdl"><span class="rd">1/13<small>（水）</small></span></div><div class="rtm">13:00〜14:30</div></div>
-  <div class="face"><img src="img/kou_0370.jpg" alt="" width="90" height="120" loading="lazy"></div>
-  <div class="body">
-    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
-    <div class="catch kp">会計事務所の<wbr>「確かめる仕事」を、<wbr>AIに<wbr>下見させる</div>
-    <div class="ttl kp"><span class="tlink nolink">申告書の<wbr>自動記帳チェックと<wbr>監査は<wbr>AIに<wbr>任せる</span></div>
-    <div class="lect"><img class="lim" src="img/kou_0370.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">杉山 勇樹</span><span class="kata">杉山税理士事務所 <wbr>代表／<wbr>税理士・<wbr>AI活用コンサルタント</span></div></div><div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
-    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
-    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
-    <details class="more">
-      <summary>講演内容・講師紹介を見る</summary>
-      <div class="detail">
-        <h2>講演内容</h2>
-        <div class="honbun"><h3>税理士が毎日・毎月回している仕組みを、そのままお見せします</h3>
-<p>月次監査や申告書への転記をAIに任せる仕組みと、お客様の情報を守りながら事務所で安全に使うための決まりまで、現場で使っている実例でご紹介します。</p>
-<hr>
-<h3>講座内容</h3>
-<ul>
-<li><strong>朝の1枚</strong>：朝いちばんに、今日やること・期限・お客様への返事待ちが1枚で届く</li>
-<li><strong>月次監査をAIが下見</strong>：二重計上・残高のずれ・税区分の誤りをAIが先に洗い出し、人は確かめるだけで済む</li>
-<li><strong>お客様向け月次レポート</strong>：数字の要点と、お客様に確認したいことを、1枚にまとめて届ける</li>
-<li><strong>決算前の見込みと納税資金</strong>：3月決算の前に、利益と納税額の目安をつかみ、納税で慌てない</li>
-<li><strong>事務所でAIを安全に使うためのセキュリティ対策</strong>：お客様の情報をAIに渡すときの決まり、職員への使わせ方、パソコンやソフトの更新の確かめ方まで、事務所ですぐに始められる守り方をお伝えする</li>
-<li><strong>申告書への転記をAIに任せる</strong>：AIが人の代わりにパソコンの画面を操作し、数字を申告書へ書き写す。人は最後に確かめるだけで済む</li></ul></div>
-        <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0370.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">杉山 勇樹<small>（すぎやま ゆうき）</small></div><div class="lc-k kp">杉山税理士事務所 <wbr>代表／<wbr>税理士・<wbr>AI活用コンサルタント</div><div class="lc-p"><p>愛知県の税理士法人で、法人・個人の税務に携わってきた税理士です。大学院を修了後、現場でまず直面したのは終わりの見えない残業でした。多くの先生が通ってこられた道だと思います。なんとか業務を効率化できないかと考え、専門知識のないところからAIを独学で取り入れた結果、繁忙期の残業を50％以上削減しました。この働き方を広くお伝えしたいと考え、2026年7月に税理士法人を退職し、独立して「杉山税理士事務所」を開設。先生方の判断力やご経験は、AIに置き換わるものではありません。雑務はAIに任せ、人は判断に専念する。同じ現場を知る税理士だからこそ、地に足のついたAI活用をお手伝いできると考えております。</p></div></div></div><div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k kp">税理士法人ベリーベスト <wbr>税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
-        <h2>開催概要</h2>
-        <dl class="gaiyo">
-          <dt>日時</dt><dd>2027年1月13日（水）13:00〜14:30<span class="gnote">受付 12:30〜</span></dd>
-          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
-          <dt>対象</dt><dd>所長先生・所員様 限定</dd>
-          <dt>定員</dt><dd>20名（先着順。満席の場合はご了承ください）</dd>
-          <dt>受講料</dt><dd>特別ご招待</dd>
-          <dt>セミナーNo</dt><dd>5622</dd>
-        </dl>
-      </div>
-    </details>
-  </div>
-</div>
-<div class="card" id="no5632" style="--k:#b59b5c">
-  <div class="rail rl2"><div class="rdl"><span class="rd">1/15<small>（金）</small></span></div><div class="rtm">14:00〜16:10</div></div>
-  <div class="face"><img src="img/kou_0565.jpg" alt="" width="90" height="120" loading="lazy"></div>
-  <div class="body">
-    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
-    <div class="catch kp">止まった<wbr>交渉を<wbr>再起動させる<wbr>アイデアと<wbr>実務知識</div>
-    <div class="ttl kp"><span class="tlink nolink">不動産権利の<wbr>調整や<wbr>買取交渉の<wbr>障害と<wbr>解決への<wbr>アイデア</span></div>
-    <div class="lect"><img class="lim" src="img/kou_0565.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">三土 未知生</span><span class="kata">弁護士法人樋口国際法律事務所 <wbr>弁護士</span></div></div>
-    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
-    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
-    <details class="more">
-      <summary>講演内容・講師紹介を見る</summary>
-      <div class="detail">
-        <h2>講演内容</h2>
-        <div class="honbun"><p><strong>
-不動産権利調整や買取交渉</strong>の場面では、取引の前提となる条件が整わず、交渉が進められないケースがあります。対象となる権利の権利者が認知症であったり、共有関係にある権利者の意見が食い違っていたり、対処すべき課題は様々であり臨機応変な対応が求められます。<br>
-うまくいかないとあきらめていた案件も、アイデア次第で、動き出すことがあります。<br>
-今回は、実例をもとにしたモデルケースを取り上げ、考え方の道筋と関連する分野の基礎知識を解説します。<br>
-</p>
-<hr><strong>
-【１】交渉の着眼点<br>
-【２】取引障害への対応事例と基礎知識</strong><br><ol><li>接道用敷地の共有者が認知症である事例</li><li>接道用敷地が訴訟に至った事例</li><li>売主の遺産分割が難航する事例</li><li>売主の国際相続が絡む事例</li><li>通行権についての係争が絡む事例</li></ol><strong>【３】取引材料の発掘</strong><hr>※本セミナーは全国経友会と株式会社東京アプレイザルとの共同開催となります。</div>
-        <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0565.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">三土 未知生<small>（みつち みちお）</small></div><div class="lc-k kp">弁護士法人樋口国際法律事務所 <wbr>弁護士</div><div class="lc-p"><p>2006年 早稲田大学法学部卒業<br>
-2006年 株式会社日本航空インターナショナル<br>
-2012年 上智大学法科大学院修了<br>
-2014年 吉澤総合法律事務所<br>
-2018年 株式会社国際協力銀行<br>
-2019年 ばんせいホールディングス株式会社<br>
-2020年 外務省（在インドネシア日本国大使館）<br>
-2022年 弁護士法人樋口国際法律事務所</p><p>国内法律事務所での不動産関係法務の経験を活かし、2019年からはスリランカのホテル開発プロジェクトで用地買収などを担当。在インドネシア日本大使館での日本企業への支援業務を経て、現職。国内企業法務と国際法務を総合的に取り扱っている。</p></div></div></div>
-        <h2>開催概要</h2>
-        <dl class="gaiyo">
-          <dt>日時</dt><dd>2027年1月15日（金）14:00〜16:10<span class="gnote">受付 13:30〜</span></dd>
-          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
-          <dt>対象</dt><dd>会計事務所所長・所員様</dd>
-          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
-          <dt>受講料</dt><dd>特別ご招待</dd>
-          <dt>セミナーNo</dt><dd>5632</dd>
-        </dl>
-      </div>
-    </details>
-  </div>
-</div>
-<div class="card" id="no5649" style="--k:#b59b5c">
-  <div class="rail rl2"><div class="rdl"><span class="rd">1/15<small>（金）</small></span></div><div class="rtm">16:00〜17:30</div></div>
-  <div class="face"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"></div>
-  <div class="body">
-    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
-    <div class="catch kp">AIが<wbr>パソコンを<wbr>勝手に<wbr>操作！</div>
-    <div class="ttl kp"><span class="tlink nolink">年末調整・<wbr>確定申告を、<wbr>AIで<wbr>自動化します。<wbr>会計ソフト・<wbr>申告書ソフトまで<wbr>「完全自動化」する<wbr>方法</span></div>
-    <div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
-    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
-    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
-    <details class="more">
-      <summary>講演内容・講師紹介を見る</summary>
-      <div class="detail">
-        <h2>講演内容</h2>
-        <div class="honbun"><p>年末調整・確定申告の繁忙期を、AIと一緒に乗り切りませんか。<br>
-弥生会計や達人シリーズ、MyKomonなど、API連携が難しい既存システムを<strong>AIが直接操作する方法</strong>を実演します。<br>
-今の業務環境を大きく変えることなく、資料の読み取りから入力、申告書の作成、お客様へのご案内まで、年末調整・確定申告の作業がどう変わるのかを具体的に解説します。<br>
-GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説します。</p>
-<h3>講演内容</h3>
-<ol>
-<li>AIがパソコンを操作する時代へ：何ができるようになったのか</li>
-<li>【年末調整編】資料の回収・読み取り → 入力 → 法定調書までをAIで</li>
-<li>【確定申告編】資料の読み取り → 会計ソフトの仕訳 → 申告書の作成までをAIで</li>
-<li>API連携が無いソフト（弥生会計・達人シリーズ・MyKomon など）もそのまま使える理由</li>
-<li>お客様へのご案内・顧客別レポートもAIが作成</li>
-<li>所長が決めておくこと：任せる作業と、人が確認する作業の分け方</li>
-</ol></div>
-        <h2>講師紹介</h2>
-        <div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k kp">税理士法人ベリーベスト <wbr>税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
-        <h2>開催概要</h2>
-        <dl class="gaiyo">
-          <dt>日時</dt><dd>2027年1月15日（金）16:00〜17:30<span class="gnote">受付 15:30〜</span></dd>
-          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
-          <dt>対象</dt><dd>会計事務所所長様 限定</dd>
-          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
-          <dt>受講料</dt><dd>特別ご招待</dd>
-          <dt>セミナーNo</dt><dd>5649</dd>
-        </dl>
-      </div>
-    </details>
-  </div>
-</div>
+  <nav class="mnav" aria-label="開催月"><a href="#m1">1月<span class="n">4</span></a><a href="#m2">2月<span class="n">7</span></a></nav>
+  <section id="m1"><h2 class="mh">2027年1月<span class="mn">4件</span></h2>
 <div class="card" id="no5676" style="--k:#b59b5c">
   <div class="rail rl2"><div class="rdl"><span class="rd">1/20<small>（水）</small></span></div><div class="rtm">13:00〜14:30</div></div>
   <div class="face"><img src="img/kou_0669.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
     <div class="catch kp">古田土会計松本毅氏 <wbr>× <wbr>荒井悠輔氏 <wbr>コラボセミナー特別回 <wbr>350名規模の<wbr>会計事務所の<wbr>取組事例</div>
-    <div class="ttl kp"><span class="tlink nolink">AIで<wbr>変える<wbr>会計事務所の<wbr>業務と<wbr>顧問先サービス</span></div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/vXQ6He6uDkDGr8cuZEnUsX?pr=Mailmag" target="_blank" rel="noopener">AIで<wbr>変える<wbr>会計事務所の<wbr>業務と<wbr>顧問先サービス</a></div>
     <div class="lect"><img class="lim" src="img/kou_0669.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">松本 毅</span><span class="kata">税理士法人古田土会計 <wbr>執行役員／<wbr>人財開発本部・<wbr>事業推進本部 <wbr>本部長</span></div></div><div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
-    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/vXQ6He6uDkDGr8cuZEnUsX?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -355,16 +226,46 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
     </details>
   </div>
 </div>
+<div class="card" id="no5722" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">1/20<small>（水）</small></span></div><div class="rtm">16:00〜17:30</div></div>
+  <div class="face"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">ライブ配信</span></div>
+    <div class="catch kp">20以上の<wbr>業務を<wbr>自動化した<wbr>税理士が<wbr>実演</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/eZZGGWMoQNEKQJAmJg82J2?pr=Mailmag" target="_blank" rel="noopener">今年の<wbr>確定申告から<wbr>使える！<wbr>&quot;完全自動化&quot;AIの<wbr>到達点</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/eZZGGWMoQNEKQJAmJg82J2?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>会計事務所にとって、一年の中でも特に業務が集中する確定申告期。<br>最新のAIは、人と同じように画面を見ながら会計ソフトや申告書ソフトを操作できるようになり、資料の読み取りから仕訳の入力、申告書の作成まで、その多くを自動化できる環境が整いつつあります。一方で、事務所全体で活用していくには、AIに任せる工程と人が確認する工程の線引きなど、あらかじめ決めておきたい点もあります。</p><p>本セミナーでは、確定申告業務をAIでどこまで自動化できるのか、その到達点を実演とともにご紹介します。<br>あわせて、事務所で活用する際に押さえておきたい「構築・保守」「情報漏洩対策」のポイントを、実務家の視点から解説いただきます。</p><p>さらに後半では、クラウド会計freeeを活用して、ご自身で仕組みを構築することなく、この申告期から安全に始められる方法をお伝えします。</p><h3>こんな方におすすめ</h3><ul><li>AIが会計ソフトを操作して確定申告業務を進める様子を、実演で見ておきたい方</li><li>複雑な仕組み構築なしで、今年の確定申告からAI自動化を取り入れたい方</li><li>AIに任せる工程・人が確認する工程の線引きを知っておきたい方</li></ul></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k kp">税理士法人ベリーベスト <wbr>税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年1月20日（水）16:00〜17:30</dd>
+          <dt>会場</dt><dd><b>ライブ配信</b><span class="gnote"></span></dd>
+          <dt>対象</dt><dd>会計事務所所長・所員様</dd>
+          
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5722</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
 <div class="card" id="no5633" style="--k:#b59b5c">
   <div class="rail rl2"><div class="rdl"><span class="rd">1/22<small>（金）</small></span></div><div class="rtm">14:00〜16:10</div></div>
   <div class="face"><img src="img/kou_0659.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
     <div class="catch kp">裁判例から<wbr>学ぶ<wbr>トラブル防止の<wbr>ポイント</div>
-    <div class="ttl kp"><span class="tlink nolink">税理士が<wbr>知っておきたい<wbr>損害賠償責任の<wbr>実務</span></div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/3vv9Hwf7yJKJZhbNpooMgU?pr=Mailmag" target="_blank" rel="noopener">税理士が<wbr>知っておきたい<wbr>損害賠償責任の<wbr>実務</a></div>
     <div class="lect"><img class="lim" src="img/kou_0659.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">河村 尚</span><span class="kata">和田倉門法律事務所 <wbr>弁護士（東京弁護士会）⁠／<wbr>シニアアソシエイト</span></div></div><div class="lect"><img class="lim" src="img/kou_0660.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">内田 久美子</span><span class="kata">和田倉門法律事務所 <wbr>弁護士（第二東京弁護士会）⁠／<wbr>パートナー</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
-    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/3vv9Hwf7yJKJZhbNpooMgU?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -399,10 +300,10 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
     <div class="catch kp">海外の<wbr>金融商品の<wbr>課税関係についても<wbr>対応</div>
-    <div class="ttl kp"><span class="tlink nolink">最新の<wbr>税制改正に<wbr>対応！！<wbr>個人の<wbr>『金融商品』に<wbr>係る<wbr>税務</span></div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/HSaBJdzXDrhGc8qUWFPnYP?pr=Mailmag" target="_blank" rel="noopener">最新の<wbr>税制改正に<wbr>対応！！<wbr>個人の<wbr>『金融商品』に<wbr>係る<wbr>税務</a></div>
     <div class="lect"><img class="lim" src="img/kou_0668.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">阿部 行輝</span><span class="kata">阿部行輝税理士事務所 <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
-    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/HSaBJdzXDrhGc8qUWFPnYP?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -460,17 +361,17 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
       </div>
     </details>
   </div>
-</div></section><section id="m2"><h2 class="mh">2027年2月<span class="mn">5件</span></h2>
+</div></section><section id="m2"><h2 class="mh">2027年2月<span class="mn">7件</span></h2>
 <div class="card" id="no5693" style="--k:#b59b5c">
   <div class="rail rl2"><div class="rdl"><span class="rd">2/1<small>（月）</small></span></div><div class="rtm">14:00〜16:10</div></div>
   <div class="face"><img src="img/kou_0469.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
     <div class="catch kp">デジタル資産市場の<wbr>拡大により<wbr>ニーズが<wbr>急増！</div>
-    <div class="ttl kp"><span class="tlink nolink">暗号資産（仮想通貨）に<wbr>代表される<wbr>デジタル資産の<wbr>税務</span></div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/dYygyWgDTL7UMVFcrwHB7h?pr=Mailmag" target="_blank" rel="noopener">暗号資産（仮想通貨）に<wbr>代表される<wbr>デジタル資産の<wbr>税務</a></div>
     <div class="lect"><img class="lim" src="img/kou_0469.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">沼澤 健人</span><span class="kata">株式会社Aerial <wbr>Partners <wbr>取締役 <wbr>Head <wbr>of <wbr>Aerial <wbr>Partners</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
-    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/dYygyWgDTL7UMVFcrwHB7h?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -498,16 +399,70 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
     </details>
   </div>
 </div>
+<div class="card" id="no5747" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/1<small>（月）</small></span></div><div class="rtm">14:00〜16:00</div></div>
+  <div class="face"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
+    <div class="catch kp">先生が<wbr>ご存じの<wbr>ソフトを、<wbr>AIが<wbr>目の<wbr>前で<wbr>動かします。</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/2KDgx8tEUtn3YTgn5w2DCj?pr=Mailmag" target="_blank" rel="noopener">はじめての<wbr>Skydive <wbr>実演セミナー【会計事務所編】</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/2KDgx8tEUtn3YTgn5w2DCj?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>ChatGPTの新機能「Skydive（スカイダイブ）」は、話しかけるだけで、AIが画面を見ながらソフトを操作します。<br>
+実務をご存じの先生ほど、速さに驚かれるはずです。<br>
+<strong>アカウントもパソコンも要りません。手ぶらでお越しください。</strong></p>
+<h3>第1部　AIがソフトをあっという間に動かす様子を、ご覧いただきます</h3>
+<ul>
+<li><strong>会計ソフト5種類</strong>（弥生会計／freee会計／マネーフォワード クラウド会計／勘定奉行／エプソン）<br>領収書や通帳を読み取り、仕訳を入力して、試算表を出すところまで、自動で動かします。</li>
+<li><strong>勤怠管理</strong>（KING OF TIME／ジョブカン勤怠管理）<br>打刻もれを見つけて、締めます。</li>
+<li><strong>給与計算</strong>（弥生給与／給与奉行）<br>勤怠を取り込み、明細を作ります。</li>
+<li><strong>申告書</strong>（達人シリーズ）<br>会計データから、下書きを作ります。</li>
+<li><strong>リクエスト</strong><br>「このソフトも動かせますか」というご希望に、講師がその場で挑戦します。</li>
+</ul>
+<p>※実演するソフトと操作は予定です。</p>
+<h3>第2部　実演をご覧になると、これからの採用と業務が見えてきます</h3>
+<ul>
+<li><strong>どのような人材を採用すればよいのでしょうか</strong><br>求人で見るポイントが変わります。</li>
+<li><strong>事務所の業務は、どう変わるのでしょうか</strong><br>AIと人の分担をお話しします。</li>
+<li><strong>2027年以降の採用は、どう考えればよいのでしょうか</strong><br>見直す順番をお伝えします。</li>
+</ul>
+<p>始め方と費用もご説明します。</p>
+<h3>Skydive（スカイダイブ）とは</h3>
+<p>OpenAI社が2026年12月に公開した、ChatGPTデスクトップアプリの機能です。<br>
+WEBのソフトも、インストール型のソフトも動かします。速さは、これまでの操作機能の10倍以上です（同社の発表）。<br>
+始めるときは、対象の有料プランが必要です（Pro 月額16,800円〜など。2026年12月22日時点・同社公式サイト）。</p>
+<hr>
+<p>※機能の更新やソフトにより、内容や操作範囲が変わることがあります。<br></p></div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">荒井 悠輔<small>（あらい ゆうすけ）</small></div><div class="lc-k kp">税理士法人ベリーベスト <wbr>税理士</div><div class="lc-p"><p>筑波大学大学院修了。資格の大原で会計学講師を務めた後、税理士法人ベリーベストに入所。法人部門責任者を経て、スタッフ100名超の組織で経営企画室長を務めた。自らClaude Code を日常業務に導入し、仕訳チェック、月次報告書、税務調査対応など20 の業務で活用を検証。現在はfreee・弥生などが主催する会計事務所向けセミナーにも登壇し、YouTube・X 等でもAI の実務活用事例を継続発信している。2026年より全国経友会（全国中小企業経友会事業協同組合）AI推進チームの統括責任者も務める。</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月1日（月）14:00〜16:00<span class="gnote">受付 13:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F セミナールーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>所長先生 限定</dd>
+          <dt>定員</dt><dd>20名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5747</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
 <div class="card" id="no5606" style="--k:#b59b5c">
   <div class="rail rl2"><div class="rdl"><span class="rd">2/3<small>（水）</small></span></div><div class="rtm">14:00〜16:10</div></div>
   <div class="face"><img src="img/kou_0220.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
     <div class="catch kp">消費税・<wbr>事業承継・<wbr>租税特別措置。<wbr>大きく<wbr>動く<wbr>改正を、<wbr>実務の<wbr>視点で</div>
-    <div class="ttl kp"><span class="tlink nolink">令和9年度税制改正の<wbr>解説</span></div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/jdAYvaRcm9fYsd6Ph2j2ua?pr=Mailmag" target="_blank" rel="noopener">令和9年度税制改正の<wbr>解説</a></div>
     <div class="lect"><img class="lim" src="img/kou_0220.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">太田 達也</span><span class="kata">公認会計士・<wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
-    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/jdAYvaRcm9fYsd6Ph2j2ua?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -548,10 +503,10 @@ GPT-6 Astra・Claude Opus 5.5の最新動向も、当日あわせて解説しま
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span><span class="tag">生成AI</span></div>
     <div class="catch kp">確定申告、<wbr>今年は<wbr>AIに<wbr>入力させる</div>
-    <div class="ttl kp"><span class="tlink nolink">コンピューターユース丸わかり<wbr>セミナー【確定申告編】</span></div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/aaqZLNGBoKJHbMXxERYFHG?pr=Mailmag" target="_blank" rel="noopener">コンピューターユース丸わかり<wbr>セミナー【確定申告編】</a></div>
     <div class="lect"><img class="lim" src="img/kou_0129.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">荒井 悠輔</span><span class="kata">税理士法人ベリーベスト <wbr>税理士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
-    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/aaqZLNGBoKJHbMXxERYFHG?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -588,16 +543,68 @@ AIがパソコンの画面を見ながら、マウスやキーボードを操作
     </details>
   </div>
 </div>
+<div class="card" id="no5725" style="--k:#b59b5c">
+  <div class="rail rl2"><div class="rdl"><span class="rd">2/10<small>（水）</small></span></div><div class="rtm">14:00〜16:10</div></div>
+  <div class="face"><img src="img/kou_0500.jpg" alt="" width="90" height="120" loading="lazy"></div>
+  <div class="body">
+    <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
+    <div class="catch kp">特例の<wbr>適用可否判断と<wbr>誤りやすい<wbr>論点を、<wbr>法令・<wbr>通達・<wbr>情報・<wbr>裁判例等から<wbr>読み解く</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/ozTiyDx7XJ5ZP63V3AxL8U?pr=Mailmag" target="_blank" rel="noopener">確定申告直前！<wbr>譲渡所得の<wbr>実務を<wbr>徹底解説！！</a></div>
+    <div class="lect"><img class="lim" src="img/kou_0500.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">平田 康治</span><span class="kata">税理士法人安心資産税会計 <wbr>専務・<wbr>税理士・<wbr>行政書士</span></div></div>
+    <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/ozTiyDx7XJ5ZP63V3AxL8U?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
+    <details class="more">
+      <summary>講演内容・講師紹介を見る</summary>
+      <div class="detail">
+        <h2>講演内容</h2>
+        <div class="honbun"><p>確定申告を目前に控えたこの時期、譲渡所得の申告で最も慎重な判断が求められるのが、特例の適用可否です。<br>
+本講座では、所有期間の判定や取得費・譲渡費用といった所得計算の各論を押さえたうえで、<br>
+主に実務で多い居住用関係の特例について、多くの人が勘違いしやすい論点や判断の難しい論点を中心に、<br>
+特例の適用可否を、根拠条文・情報等を交えて図解でわかりやすく解説いたします。<br>
+あわせて、居住用関係のまだあまり知られていない情報もお伝えします。<br>
+申告直前の確認に、ぜひお役立てください。<br>
+</p>
+<hr>
+<strong>【１】譲渡所得の各論（所有期間・収入金額・取得費・譲渡費用）</strong><br>
+<ul><li>取得日・譲渡日の選択による長期・短期の判定</li><li>取得費が不明な場合の推計と裁決事例（容認例・否認例）</li><li>取得費を引き継げるケース・引き継げないケース 他</li></ul>
+<strong>【２】居住用財産の譲渡特例（3,000万円控除・軽減税率）</strong><br>
+<ul><li>家屋と土地の所有者が異なる場合</li><li>取壊し後の土地のみ譲渡</li><li>庭先譲渡で適用可否が分かれる事例</li><li>共有土地上の2棟（令和7年6月情報）</li><li>居住実態が争われた裁決事例 他</li></ul>
+<strong>【３】被相続人の居住用財産（空き家）の譲渡特例</strong><br>
+<ul><li>賃貸併用・店舗併用住宅の適用範囲</li><li>離れ・倉庫がある敷地の1億円判定 他</li></ul>
+<hr>※本セミナーは全国経友会と株式会社東京アプレイザルとの共同開催となります。</div>
+        <h2>講師紹介</h2>
+        <div class="lc"><img src="img/kou_0500.jpg" alt="" width="90" height="120" loading="lazy"><div class="lc-b"><div class="lc-n">平田 康治<small>（ひらた こうじ）</small></div><div class="lc-k kp">税理士法人安心資産税会計 <wbr>専務・<wbr>税理士・<wbr>行政書士</div><div class="lc-p"><p>1981年生まれ 青森県出身<br>
+2011年 税理士法人安心資産税会計 入社<br>
+2024年 税理士法人安心資産税会計 社員就任<br>
+主に地主の相続や譲渡等の申告、対策の実務案件を数多く手掛ける資産税のスペシャリスト。<br>
+判断困難な小規模宅地等の特例で数千万円の減額実例多数あり。</p><p>【著書等】<br>
+「Q&amp;A実例から学ぶ配偶者居住権のすべて」（ぎょうせい）<br>
+「Q&amp;A空き家譲渡特例のすべて 令和6年施行対応版」（ぎょうせい）<br>
+「Q&amp;A居住用財産譲渡特例のすべて」（ぎょうせい）<br>
+「月刊税理2025年5月号（小規模宅地等の特例の記事執筆）」（ぎょうせい）</p></div></div></div>
+        <h2>開催概要</h2>
+        <dl class="gaiyo">
+          <dt>日時</dt><dd>2027年2月10日（水）14:00〜16:10<span class="gnote">受付 13:30〜</span></dd>
+          <dt>会場</dt><dd>東宝日比谷ビル17F Aルーム<span class="gnote">東京都千代田区有楽町1－2－2 東宝日比谷ビル 17F</span></dd>
+          <dt>対象</dt><dd>会計事務所所長・所員様</dd>
+          <dt>定員</dt><dd>18名（先着順。満席の場合はご了承ください）</dd>
+          <dt>受講料</dt><dd>特別ご招待</dd>
+          <dt>セミナーNo</dt><dd>5725</dd>
+        </dl>
+      </div>
+    </details>
+  </div>
+</div>
 <div class="card" id="no5710" style="--k:#b59b5c">
   <div class="rail rl2"><div class="rdl"><span class="rd">2/12<small>（金）</small></span></div><div class="rtm">14:00〜16:10</div></div>
   <div class="face"><img src="img/kou_0337.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（有楽町／日比谷）</span></div>
     <div class="catch kp">経営権凍結を<wbr>防ぎ、<wbr>法的留意点・<wbr>不利益に<wbr>対応する</div>
-    <div class="ttl kp"><span class="tlink nolink">事業承継信託の<wbr>契約・<wbr>重説実務</span></div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/nfmVmX8sDMxqYKhCFzYHrY?pr=Mailmag" target="_blank" rel="noopener">事業承継信託の<wbr>契約・<wbr>重説実務</a></div>
     <div class="lect"><img class="lim" src="img/kou_0337.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">斎藤 竜</span><span class="kata">司法書士事務所リーガルエステート <wbr>代表司法書士</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
-    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/nfmVmX8sDMxqYKhCFzYHrY?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -639,11 +646,11 @@ AIがパソコンの画面を見ながら、マウスやキーボードを操作
   <div class="face"><img src="img/kou_0647.jpg" alt="" width="90" height="120" loading="lazy"></div>
   <div class="body">
     <div class="badges"><span class="venue">東京（銀座）</span></div>
-    <div class="catch kp">〜AIが<wbr>変える<wbr>「採用・組織・経営」<wbr>〜</div>
-    <div class="ttl kp"><span class="tlink nolink">『3兆円企業』と<wbr>『1人+AI企業』<wbr>両方を<wbr>経営して<wbr>見えた<wbr>会社の<wbr>未来</span></div>
+    <div class="catch kp">前LINEヤフー代表 <wbr>川邊健太郎氏特別講演</div>
+    <div class="ttl kp"><a class="tlink" href="https://www.zenkoku-keiyukai.or.jp/seminar/Zk85FfrjDwqeA9bMbVddir?pr=Mailmag" target="_blank" rel="noopener">『3兆円企業』と<wbr>『1人+AI企業』<wbr>両方を<wbr>経営して<wbr>見えた<wbr>会社の<wbr>未来</a></div>
     <div class="lect"><img class="lim" src="img/kou_0647.jpg" alt="" width="90" height="120" loading="lazy"><div class="lt"><span class="ln">川邊 健太郎</span><span class="kata">前LINEヤフー代表取締役会長／<wbr>AIソロプレナー</span></div></div>
     <dl class="meta"><dt class="fee-l"><span class="lb">受講料</span></dt><dd class="fee">特別ご招待</dd></dl>
-    <div class="act"><a class="abtn dummy" href="#" role="button">このセミナーに申し込む</a><span class="anote" hidden>お申し込みページは準備中です（いまはダミーのボタンです）</span></div>
+    <div class="act"><a class="abtn" href="https://www.zenkoku-keiyukai.or.jp/seminar/Zk85FfrjDwqeA9bMbVddir?pr=Mailmag" target="_blank" rel="noopener">このセミナーに申し込む</a></div>
     <details class="more">
       <summary>講演内容・講師紹介を見る</summary>
       <div class="detail">
@@ -674,7 +681,7 @@ AIがパソコンの画面を見ながら、マウスやキーボードを操作
     </details>
   </div>
 </div></section>
-  <div class="apply"><b>お申し込みについて</b>　特別ご招待の<wbr>お申し込み<wbr>方法は、<wbr>準備ができしだいこちらで<wbr>ご案内します。</div>
+  <div class="apply"><b>お申し込みについて</b>　各セミナーの<wbr>「このセミナーに申し込む」<wbr>ボタンから、<wbr>くわしい<wbr>ご案内と<wbr>お申し込みの<wbr>ページへ<wbr>お進みください。<wbr>お席に<wbr>限りがございますので、<wbr>お早めに<wbr>お申し込みください。</div>
 </main>
 <footer class="sf">
   <div class="gut">
