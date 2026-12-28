@@ -52,10 +52,11 @@ h1 { font-size: 30px; font-weight: 700; line-height: 1.4; color: var(--navy); le
 .facts .feeb dd { color: var(--red); font-size: 17px; padding-top: 4px; }
 .mnav { justify-content: center; }
 .lb { display: inline-block; min-width: 5.2em; text-align: center; font-size: 12px; border: 1px solid var(--line2); padding: 0 6px; color: var(--gray); background: #fff; line-height: 1.6; }
-.mnav { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 6px; }
-.mnav a { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; color: var(--navy); background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 999px; padding: 3px 14px; text-decoration: none; }
-.mnav a:hover, .mnav a:focus-visible { border-color: var(--blue); outline: none; }
-.mnav .n { font-size: 12px; color: var(--gray); }
+.mnav { display: flex; gap: 14px; flex-wrap: wrap; margin: 4px 0 12px; }
+.mnav a { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 150px; box-sizing: border-box; font-size: 19px; font-weight: 700; line-height: 1.4; color: #fff; background: var(--navy); border: 2px solid var(--navy); border-radius: 999px; padding: 9px 20px; text-decoration: none; }
+   .mnav a::after { content: ""; width: 7px; height: 7px; margin-top: -4px; border-right: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(45deg); }
+.mnav a:hover, .mnav a:focus-visible { background: var(--blue); border-color: var(--blue); outline: none; }
+.mnav .n { font-size: 15px; font-weight: 500; color: #fff; }
 h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-weight: 700; color: var(--navy); letter-spacing: .05em; margin: 34px 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--blue); scroll-margin-top: 12px; }
 .mn { font-size: 13px; font-weight: 400; color: var(--gray); }
 .card { display: flex; gap: 16px; border: 1px solid var(--line); border-left: 5px solid var(--k); border-radius: 6px; padding: 16px 16px 16px 14px; margin-bottom: 14px; background: #fff; scroll-margin-top: 12px; }
@@ -177,7 +178,7 @@ h2.mh { display: flex; align-items: baseline; gap: 10px; font-size: 19px; font-w
       <div class="feeb"><dt>受講料</dt><dd>特別ご招待</dd></div>
     </dl>
   </div>
-  <nav class="mnav" aria-label="開催月"><a href="#m1">1月<span class="n">7</span></a><a href="#m2">2月<span class="n">11</span></a></nav>
+  <nav class="mnav" aria-label="開催月"><a href="#m1">1月<span class="n">7件</span></a><a href="#m2">2月<span class="n">11件</span></a></nav>
   <section id="m1"><h2 class="mh">2027年1月<span class="mn">7件</span></h2>
 <div class="card" id="no5610" style="--k:#b59b5c">
   <div class="rail rl2"><div class="rdl"><span class="rd">1/20<small>（水）</small></span></div><div class="rtm">16:00〜18:00</div></div>
